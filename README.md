@@ -51,6 +51,8 @@ flowchart TB
   CF --> S3["S3, 비공개<br/>site 칸만 읽힘"]
   TF["Terraform<br/>plan, apply"] -.-> CF
   TF -.-> S3
+  S3 ~~~ PAD[" "]
+  style PAD fill:none,stroke:none
 
   classDef box fill:#E4E8F2,stroke:#434C66,color:#1B2238
   classDef tool fill:#F0DC48,stroke:#5C5200,color:#1B2238
