@@ -32,20 +32,12 @@
 2. **혼자 해 보는 중.** 코디세이 AI 올인원 본과정에서는 혼자 공부해서 배포까지 해 보고 있습니다. 아직 진행 중입니다.
 3. **그 사이 잇기.** 백엔드 네 단계를 스스로 짜서 수업과 제 작업으로 채워 갑니다. 데이터베이스 단계는 수업의 팀 과제인 캠핑카 대여 웹으로 마쳤습니다.
 
-```mermaid
-%%{init: {'flowchart': {'rankSpacing': 24}}}%%
-flowchart TB
-  accTitle: 백엔드 과정의 차례
-  accDescr: 데이터베이스는 2026년 1학기에 마쳤고, 클라우드는 2026년 2학기 수업에서 했습니다. 원리 이론은 2026년 12월부터, Java는 2027년입니다.
-  A["데이터베이스<br/>2026-1 · 끝"] --> B["클라우드<br/>2026-2 · 수업"]
-  B --> C["원리 이론<br/>2026.12부터"]
-  C --> D["Java<br/>2027"]
-
-  classDef box fill:#E4E8F2,stroke:#434C66,color:#1B2238
-  classDef next fill:#F0DC48,stroke:#5C5200,color:#1B2238
-  class A,B,D box
-  class C next
-```
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/path-dark-narrow.svg">
+  <source media="(max-width: 600px)" srcset="./assets/path-light-narrow.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/path-dark.svg">
+  <img src="./assets/path-light.svg" width="100%" alt="백엔드 과정의 차례: 데이터베이스(2026-1, 끝), 클라우드(2026-2, 수업에서), 원리 이론(다음, 2026.12부터), Java(2027).">
+</picture>
 
 ### 옆에서 배운 것: Floe 데모를 AWS에 배포
 
@@ -54,16 +46,15 @@ flowchart TB
 ```mermaid
 flowchart TB
   accTitle: Floe 데모 배포 그림
-  accDescr: 방문자는 CloudFront를 거쳐서만 S3의 사이트 파일을 봅니다. S3, CloudFront, IAM 그룹과 예산 알림은 Terraform으로 만들었습니다.
+  accDescr: 방문자는 CloudFront를 거쳐서만 S3의 사이트 파일을 봅니다. S3와 CloudFront는 Terraform으로 만들었습니다.
   V["방문자"] --> CF["CloudFront<br/>HTTPS · OAC"]
   CF --> S3["S3, 비공개<br/>site 칸만 읽힘"]
   TF["Terraform<br/>plan, apply"] -.-> CF
   TF -.-> S3
-  TF -.-> G["IAM 그룹<br/>예산 알림"]
 
   classDef box fill:#E4E8F2,stroke:#434C66,color:#1B2238
   classDef tool fill:#F0DC48,stroke:#5C5200,color:#1B2238
-  class V,CF,S3,G box
+  class V,CF,S3 box
   class TF tool
 ```
 
@@ -91,9 +82,9 @@ Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니�
 
 | 과정 | 지금 |
 |---|---|
-| AI 네이티브 1기 (2026.07 ~ 11) | 수료 |
-| AI 올인원 1기 입학연수 (2026.10 ~ 11) | 수료 |
-| AI 올인원 1기 본과정 | 진행&nbsp;중 |
+| AI 네이티브 1기 | 수료 (2026.07 ~ 11) |
+| AI 올인원 1기 입학연수 | 수료 (2026.10 ~ 11) |
+| AI 올인원 1기 본과정 | 진행 중 |
 
 **네이티브에서 만든 것**
 
