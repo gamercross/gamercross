@@ -34,16 +34,15 @@
 flowchart TB
   accTitle: Floe 데모 배포 그림
   accDescr: 방문자는 CloudFront를 거쳐서만 S3의 사이트 파일을 봅니다. S3, CloudFront, IAM 그룹과 예산 알림은 Terraform으로 만들었습니다.
-  V["방문자 브라우저"] --> CF["CloudFront<br/>HTTPS · OAC"]
-  CF --> S3["S3, 바깥 공개 막음<br/>CloudFront는 site 칸만 읽음"]
-  TF["Terraform으로 만듦<br/>CloudShell에서 plan 뒤 apply"] -.-> CF
-  TF -.-> S3
-  TF -.-> G["계정 지키기<br/>IAM 그룹 · 예산 알림"]
+  V["방문자"] --> CF
+  subgraph T["Terraform으로 만든 것"]
+    CF["CloudFront<br/>HTTPS · OAC"] --> S3["S3, 비공개<br/>site 칸만 읽힘"]
+    S3 ~~~ G["IAM 그룹<br/>예산 알림"]
+  end
 
   classDef box fill:#E4E8F2,stroke:#434C66,color:#1B2238
-  classDef mine fill:#F0DC48,stroke:#5C5200,color:#1B2238
   class V,CF,S3,G box
-  class TF mine
+  style T fill:#F7EFB4,stroke:#5C5200,color:#1B2238
 ```
 
 - **정하기.** 배포 길을 먼저 문서로 정하고, 도구마다 맡는 역할을 나눴습니다.
@@ -62,7 +61,7 @@ Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니�
 
 ## PELOVA
 
-만들기 전에 함께 정하고, 보안 점검을 통과해야 실행되는 바이브코딩 데스크톱 앱을 내건 팀 프로젝트입니다. 저는 QA(만든 것이 제대로 도는지 확인하는 일)를 맡았고, 팀은 우송대학교 2026년도 제2회 AI·SW 창업아이디어 경진대회에서 **2위(교내상)** 를 했습니다.
+만들기 전에 함께 정하고, 보안 점검을 통과해야 실행되는 바이브코딩 데스크톱 앱을 내건 팀 프로젝트입니다. 저는 QA(만든 것이 제대로 도는지 확인하는 일)를 맡았고, 팀은 우송대학교 2026년도 제2회 AI·SW 창업아이디어 경진대회에서 <strong>2위(교내상)</strong>를 했습니다.
 
 ## 코디세이
 
@@ -70,7 +69,7 @@ Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니�
 |---|---|
 | AI 네이티브 1기 (2026.07 ~ 11) | 수료 |
 | AI 올인원 1기 입학연수 (2026.10 ~ 11) | 수료 |
-| AI 올인원 1기 본과정 | 진행 중 |
+| AI 올인원 1기 본과정 | 진행&nbsp;중 |
 
 **네이티브에서 만든 것**
 
