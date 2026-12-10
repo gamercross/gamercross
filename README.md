@@ -1,8 +1,8 @@
 <!-- night-sky palette: navy 0D1B3E · blue 3D7BFF · ice BFD9FF · starlight E8F0FF · gold D9B26A -->
 
-<img align="right" width="35%" src="./assets/art/hero-field.jpg" alt="Frieren in a field of glowing flowers" />
+<img align="right" width="300" src="./assets/art/hero-field.jpg" alt="Frieren in a field of glowing flowers" />
 
-<h1><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/name-light.svg"><img src="./assets/rpg/name.svg" width="420" alt="GAMERCROSS — a wanderer between design &amp; code"></picture></h1>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/name-light.svg"><img src="./assets/rpg/name.svg" width="420" alt="GAMERCROSS — a wanderer between design &amp; code"></picture>
 
 어서 오세요, 여행자님. ✦ 저는 이재엽(Jae Yeup Lee)입니다.
 
@@ -28,7 +28,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt=""></picture>
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-i-light.svg"><img src="./assets/rpg/chapter-i.svg" width="100%" alt="Chapter I — Adventurer Record"></picture></h2>
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-i-light.svg"><img src="./assets/rpg/chapter-i.svg" width="100%" alt="Chapter I — Adventurer Record"></picture></h3>
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/rpg/status-narrow.svg">
@@ -51,7 +51,7 @@
 
 <div align="center">
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-ii-light.svg"><img src="./assets/rpg/chapter-ii.svg" width="100%" alt="Chapter II — Grimoire"></picture></h2>
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-ii-light.svg"><img src="./assets/rpg/chapter-ii.svg" width="100%" alt="Chapter II — Grimoire"></picture></h3>
 
 <sub>✦ VISUAL SPELLS ✦</sub><br />
 <img src="https://skillicons.dev/icons?i=ai,ps,ae,pr,xd&theme=dark" alt="Illustrator, Photoshop, After Effects, Premiere Pro, XD" />
@@ -65,7 +65,7 @@
 <sub>✦ LEARNED AT A PARTY'S SIDE ✦ 옆에서 배움</sub><br />
 <img src="https://skillicons.dev/icons?i=aws,terraform&theme=dark" alt="옆에서 배움: AWS, Terraform" />
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-iii-light.svg"><img src="./assets/rpg/chapter-iii.svg" width="100%" alt="Chapter III — Quest Log"></picture></h2>
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-iii-light.svg"><img src="./assets/rpg/chapter-iii.svg" width="100%" alt="Chapter III — Quest Log"></picture></h3>
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/rpg/quests-narrow.svg">
@@ -98,7 +98,7 @@
 
 <div align="center">
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-iv-light.svg"><img src="./assets/rpg/chapter-iv.svg" width="100%" alt="Chapter IV — Relics"></picture></h2>
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-iv-light.svg"><img src="./assets/rpg/chapter-iv.svg" width="100%" alt="Chapter IV — Relics"></picture></h3>
 
 <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><img src="./assets/rpg/relic-final-proj.svg" width="410" alt="Floe — AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 제 몫: 5인 팀 팀장, 총괄과 AI 연동." /></a>
 <a href="https://github.com/gamercross/archi-board"><img src="./assets/rpg/relic-archi-board.svg" width="410" alt="Archi Board — 코드와 문서를 읽어 아키텍처 보드 한 장을 그리는 Claude Code 스킬. 혼자 만들었습니다." /></a>
@@ -116,7 +116,7 @@
 
 PELOVA는 바이브코딩 데스크톱 앱 팀 프로젝트입니다. 저는 QA(만든 것이 제대로 도는지 확인하는 일)를 맡았고, 팀은 우송대학교 2026년도 제2회 AI·SW 창업아이디어 경진대회에서 <strong>2위(교내상)</strong>를 했습니다.
 
-### ✦ 옆에서 배운 것: Floe 데모를 AWS에 배포
+#### ✦ 옆에서 배운 것: Floe 데모를 AWS에 배포
 
 팀 과제 가운데 제가 정하고 실행한 부분만 적었습니다.
 
@@ -146,7 +146,7 @@ flowchart TB
 
 Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니다. 결정과 실행, 계정 설정을 맡았습니다.
 
-### ✦ 이렇게 준비하고 공부했습니다
+#### ✦ 이렇게 준비하고 공부했습니다
 
 1. **수업 실습으로 바탕 잡기.** EC2 서버, 도메인, 로드 밸런서, RDS, S3와 CloudFront, 그리고 다 쓴 자원 지우기까지 다뤘습니다.
 2. **내 것에 대 보기.** 데모는 정적 파일뿐이라, 서버 없이 S3와 CloudFront로 올렸습니다.
@@ -155,7 +155,7 @@ Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니�
 
 <div align="center">
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-v-light.svg"><img src="./assets/rpg/chapter-v.svg" width="100%" alt="Chapter V — The Trail"></picture></h2>
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-v-light.svg"><img src="./assets/rpg/chapter-v.svg" width="100%" alt="Chapter V — The Trail"></picture></h3>
 
 <img src="./assets/header.gif" width="100%" alt="night sky journey" />
 
@@ -163,14 +163,14 @@ Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니�
 
 <img src="https://raw.githubusercontent.com/gamercross/gamercross/output/snake-night.svg" width="100%" alt="contribution snake" />
 
-<h2><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-vi-light.svg"><img src="./assets/rpg/chapter-vi.svg" width="100%" alt="Chapter VI — Send a Familiar"></picture></h2>
+<h3><picture><source media="(prefers-color-scheme: light)" srcset="./assets/rpg/chapter-vi-light.svg"><img src="./assets/rpg/chapter-vi.svg" width="100%" alt="Chapter VI — Send a Familiar"></picture></h3>
 
-<a href="https://gamercross.github.io/"><img src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-0D1B3E?style=for-the-badge&logo=githubpages&logoColor=BFD9FF" alt="포트폴리오" /></a>
-<a href="https://gamercross.github.io/en/"><img src="https://img.shields.io/badge/English-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="English" /></a>
-<a href="https://gamercross.github.io/career-roadmap/"><img src="https://img.shields.io/badge/%EC%BB%A4%EB%A6%AC%EC%96%B4%20%EB%A1%9C%EB%93%9C%EB%A7%B5-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="커리어 로드맵" /></a>
+<a href="https://gamercross.github.io/"><img src="https://img.shields.io/badge/Portfolio-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="포트폴리오" /></a>
+<a href="https://gamercross.github.io/en/"><img src="https://img.shields.io/badge/Portfolio%20EN-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="Portfolio in English" /></a>
+<a href="https://gamercross.github.io/career-roadmap/"><img src="https://img.shields.io/badge/Career%20Roadmap-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="커리어 로드맵" /></a>
 <a href="https://www.linkedin.com/in/leejaeyeub/"><img src="https://img.shields.io/badge/LinkedIn-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/jaeyeob98/"><img src="https://img.shields.io/badge/Instagram-0D1B3E?style=for-the-badge&logo=instagram&logoColor=BFD9FF" alt="Instagram" /></a>
-<a href="https://x.com/gamercross98"><img src="https://img.shields.io/badge/X%28%ED%8A%B8%EC%9C%84%ED%84%B0%29-0D1B3E?style=for-the-badge&logo=x&logoColor=BFD9FF" alt="X(트위터)" /></a>
+<a href="https://x.com/gamercross98"><img src="https://img.shields.io/badge/X-0D1B3E?style=for-the-badge&logo=x&logoColor=BFD9FF" alt="X(트위터)" /></a>
 <img src="https://img.shields.io/badge/Discord-0D1B3E?style=for-the-badge&logo=discord&logoColor=BFD9FF" alt="Discord" />
 <img src="https://img.shields.io/badge/KakaoTalk-0D1B3E?style=for-the-badge&logo=kakaotalk&logoColor=BFD9FF" alt="KakaoTalk" />
 <img src="https://img.shields.io/badge/Reddit-0D1B3E?style=for-the-badge&logo=reddit&logoColor=BFD9FF" alt="Reddit" />
