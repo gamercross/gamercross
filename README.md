@@ -26,9 +26,30 @@
 | **[knowledge-engine](https://github.com/gamercross/knowledge-engine)** | 생각 · 작업 · 일정 기록을 정보에서 지식으로 올리는 Claude Code 스킬 여덟. 혼자 만들었습니다. |
 | **[DOTCI](https://gamercross.github.io/work/dotci/)** | 캠퍼스 장소에 도착하면 선배의 쪽지가 열리는 신입생용 웹. 3인 팀에서 QA · 시각 디자인 · 발표를 맡았습니다. |
 
-## Floe 데모를 AWS에 배포했습니다
+## 옆에서 배우고, 이제 혼자 해 봅니다
 
-클라우드 컴퓨팅 수업의 팀 과제였습니다. 아래에는 그중 제가 정하고 실행한 부분만 적었습니다. &nbsp;[데모 사이트 열기](https://d2ai5qb4183u6q.cloudfront.net)
+1. **옆에서 배움.** AWS 배포는 Floe에서 처음 배웠습니다. 클라우드 컴퓨팅 수업의 팀 과제였고, 저는 정하고, 올리고, 발표하는 몫을 맡았습니다. 나머지는 팀으로 했습니다.
+2. **혼자 해 보는 중.** 코디세이 AI 올인원 본과정에서는 혼자 공부해서 배포까지 해 보고 있습니다. 아직 진행 중입니다.
+3. **그 사이 잇기.** 백엔드 네 단계를 스스로 짜서 수업과 제 작업으로 채워 갑니다. 데이터베이스 단계는 수업의 팀 과제인 캠핑카 대여 웹으로 마쳤습니다.
+
+```mermaid
+%%{init: {'flowchart': {'rankSpacing': 24}}}%%
+flowchart TB
+  accTitle: 백엔드 과정의 차례
+  accDescr: 데이터베이스는 2026년 1학기에 마쳤고, 클라우드는 2026년 2학기 수업에서 했습니다. 원리 이론은 2026년 12월부터, Java는 2027년입니다.
+  A["데이터베이스<br/>2026-1 · 끝"] --> B["클라우드<br/>2026-2 · 수업"]
+  B --> C["원리 이론<br/>2026.12부터"]
+  C --> D["Java<br/>2027"]
+
+  classDef box fill:#E4E8F2,stroke:#434C66,color:#1B2238
+  classDef next fill:#F0DC48,stroke:#5C5200,color:#1B2238
+  class A,B,D box
+  class C next
+```
+
+### 옆에서 배운 것: Floe 데모를 AWS에 배포
+
+팀 과제 가운데 제가 정하고 실행한 부분만 적었습니다. &nbsp;[데모 사이트 열기](https://d2ai5qb4183u6q.cloudfront.net)
 
 ```mermaid
 flowchart TB
@@ -55,7 +76,7 @@ flowchart TB
 
 Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니다. 결정과 실행, 계정 설정은 제 손으로 했습니다.
 
-## 이렇게 준비하고 공부했습니다
+### 이렇게 준비하고 공부했습니다
 
 1. **수업 실습으로 바탕 잡기.** EC2 서버, 도메인, 로드 밸런서, RDS, S3와 CloudFront, 그리고 다 쓴 자원 지우기까지 다뤘습니다.
 2. **내 것에 대 보기.** 데모는 정적 파일뿐이라, 서버 없이 S3와 CloudFront로 올렸습니다.
