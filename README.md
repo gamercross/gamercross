@@ -34,16 +34,19 @@
 flowchart TB
   accTitle: Floe 데모 배포 그림
   accDescr: 방문자는 CloudFront를 거쳐서만 S3의 사이트 파일을 봅니다. S3, CloudFront, IAM 그룹과 예산 알림은 Terraform으로 만들었습니다.
-  V["방문자"] --> CF
-  subgraph T["Terraform으로 만든 것"]
-    CF["CloudFront<br/>HTTPS · OAC"] --> S3["S3, 비공개<br/>site 칸만 읽힘"]
-    S3 ~~~ G["IAM 그룹<br/>예산 알림"]
-  end
+  V["방문자"] --> CF["CloudFront<br/>HTTPS · OAC"]
+  CF --> S3["S3, 비공개<br/>site 칸만 읽힘"]
+  TF["Terraform<br/>plan, apply"] -.-> CF
+  TF -.-> S3
+  TF -.-> G["IAM 그룹<br/>예산 알림"]
 
   classDef box fill:#E4E8F2,stroke:#434C66,color:#1B2238
+  classDef tool fill:#F0DC48,stroke:#5C5200,color:#1B2238
   class V,CF,S3,G box
-  style T fill:#F7EFB4,stroke:#5C5200,color:#1B2238
+  class TF tool
 ```
+
+실선은 방문자의 요청이 지나는 길, 점선은 Terraform으로 만든 것입니다.
 
 - **정하기.** 배포 길을 먼저 문서로 정하고, 도구마다 맡는 역할을 나눴습니다.
 - **올리기.** AWS CloudShell에서 Terraform plan으로 미리 본 뒤 apply해, 사이트를 처음 배포했습니다.
