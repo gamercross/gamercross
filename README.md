@@ -43,6 +43,10 @@ I'm not in a hurry. I'd rather make things that linger.
 
 <img src="./assets/rpg/quests.svg" width="100%" alt="Quest board" />
 
+<sub>✦ CHRONICLES ✦ &nbsp;
+<a href="https://github.com/gamercross/codyssey">Codyssey Chronicle</a> ·
+<a href="https://github.com/gamercross/study">Study Chronicle</a></sub>
+
 <img src="./assets/rpg/chapter-iv.svg" width="100%" alt="Chapter IV — Relics" />
 
 <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><img src="./assets/rpg/relic-final-proj.svg" width="49%" alt="Floe — team final project" /></a>
