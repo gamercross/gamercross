@@ -34,11 +34,11 @@
 flowchart TB
   accTitle: Floe 데모 배포 그림
   accDescr: 방문자는 CloudFront를 거쳐서만 S3의 사이트 파일을 봅니다. S3, CloudFront, IAM 그룹과 예산 알림은 Terraform으로 만들었습니다.
-  V["방문자 브라우저"] -->|HTTPS| CF["CloudFront"]
-  CF -->|"OAC로 site 칸만"| S3["S3, 바깥 공개 막음<br/>site 칸 · state 칸"]
-  TF["Terraform<br/>CloudShell에서 plan 뒤 apply"] -->|만듦| CF
-  TF -->|만듦| S3
-  TF -->|만듦| G["계정 지키기<br/>IAM 그룹 · 예산 알림"]
+  V["방문자 브라우저"] --> CF["CloudFront<br/>HTTPS · OAC"]
+  CF --> S3["S3, 바깥 공개 막음<br/>CloudFront는 site 칸만 읽음"]
+  TF["Terraform으로 만듦<br/>CloudShell에서 plan 뒤 apply"] -.-> CF
+  TF -.-> S3
+  TF -.-> G["계정 지키기<br/>IAM 그룹 · 예산 알림"]
 
   classDef box fill:#E4E8F2,stroke:#434C66,color:#1B2238
   classDef mine fill:#F0DC48,stroke:#5C5200,color:#1B2238
@@ -46,12 +46,10 @@ flowchart TB
   class TF mine
 ```
 
-| 차례 | 제가 한 것 |
-|---|---|
-| 정하기 | 배포 길을 먼저 문서로 정하고, 도구마다 맡는 역할을 나눴습니다. |
-| 올리기 | AWS CloudShell에서 Terraform plan으로 미리 본 뒤 apply해, 사이트를 처음 배포했습니다. |
-| 지키기 | 팀원마다 IAM 계정을 나눠 주고 루트에 MFA를 걸었습니다. 막힌 권한은 하나만 더하고, 월 예산 알림을 켰습니다. |
-| 말하기 | 팀의 PM과 발표를 맡았습니다. |
+- **정하기.** 배포 길을 먼저 문서로 정하고, 도구마다 맡는 역할을 나눴습니다.
+- **올리기.** AWS CloudShell에서 Terraform plan으로 미리 본 뒤 apply해, 사이트를 처음 배포했습니다.
+- **지키기.** 팀원마다 IAM 계정을 나눠 주고 루트에 MFA를 걸었습니다. 막힌 권한은 하나만 더하고, 월 예산 알림을 켰습니다.
+- **말하기.** 팀의 PM과 발표를 맡았습니다.
 
 Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니다. 결정과 실행, 계정 설정은 제 손으로 했습니다.
 
@@ -68,13 +66,18 @@ Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니�
 
 ## 코디세이
 
-| 과정 | 때 | 지금 |
-|---|---|---|
-| AI 네이티브 1기 | 2026.07 ~ 11 | 수료 |
-| AI 올인원 1기 입학연수 | 2026.10 ~ 11 | 수료 |
-| AI 올인원 1기 본과정 | 2026.12 ~ | 진행 중 |
+| 과정 | 지금 |
+|---|---|
+| AI 네이티브 1기 (2026.07 ~ 11) | 수료 |
+| AI 올인원 1기 입학연수 (2026.10 ~ 11) | 수료 |
+| AI 올인원 1기 본과정 | 진행 중 |
 
-**네이티브에서 만든 것** &nbsp;[회의록 요약 프롬프트](https://github.com/gamercross/LLM-Prompt-Engineering) · [AI 브랜드 광고](https://github.com/gamercross/AI-Brand-Advertisement-Project) · [노코드 업무 자동화](https://github.com/gamercross/No-Code-Workflow-Automation-Project) · [프롬프트 관리 앱](https://github.com/gamercross/My-Prompt-Manager) · [여행 도우미](https://github.com/gamercross/K-Travel-Assistant) · [서울 기온 분석](https://github.com/gamercross/seoul-temperature-analysis) · [데이터를 아는 AI 비서](https://github.com/gamercross/data-ai-assistant) · [Floe로 다시 풀기 1](https://github.com/gamercross/test-1) · [Floe로 다시 풀기 2](https://github.com/gamercross/test-2) · [출발점 비교 실험](https://github.com/gamercross/Final-Proj-Result) · 파이널 [Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
+**네이티브에서 만든 것**
+
+- AI 도구: [회의록 요약 프롬프트](https://github.com/gamercross/LLM-Prompt-Engineering) · [AI 브랜드 광고](https://github.com/gamercross/AI-Brand-Advertisement-Project) · [노코드 업무 자동화](https://github.com/gamercross/No-Code-Workflow-Automation-Project)
+- 프로그램: [프롬프트 관리 앱](https://github.com/gamercross/My-Prompt-Manager) · [여행 도우미](https://github.com/gamercross/K-Travel-Assistant) · [서울 기온 분석](https://github.com/gamercross/seoul-temperature-analysis) · [데이터를 아는 AI 비서](https://github.com/gamercross/data-ai-assistant)
+- 시험과 비교: [Floe로 다시 풀기 1](https://github.com/gamercross/test-1) · [Floe로 다시 풀기 2](https://github.com/gamercross/test-2) · [출발점 비교 실험](https://github.com/gamercross/Final-Proj-Result)
+- 파이널: 팀 프로젝트 [Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
 
 **입학연수에서 만든 것** &nbsp;[Docker 작업실](https://github.com/gamercross/codyssey-1-1) · [파이썬 퀴즈 게임](https://github.com/gamercross/codyssey-1-2) · [작은 NPU 시뮬레이터](https://github.com/gamercross/codyssey-1-3)
 
@@ -82,18 +85,14 @@ Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니�
 
 ## 스터디와 학교 공부
 
-| 줄기 | 한 것 |
-|---|---|
-| 학교 전공 | 2023년에 파이썬 알고리즘 · 웹 · 컴퓨터 개론 · C/C++ 집중 과정, 2026년에 데이터베이스 · 네트워크 · 임베디드 · C++ · 리눅스 · 클라우드 · 소프트웨어 공학. [과목별 정리](https://github.com/gamercross/major-notes) |
-| 혼자 잇는 과정 | 수학(이산수학부터, 시작 전) · 원리 책(18장 가운데 2장 씀) · 백엔드 네 단계(2단계 끝). [공부 허브](https://github.com/gamercross/study) |
-| 함께 읽기 | 2025년 여름, SUSC 대학연합동아리에서 게임과 AI 논문 읽기 스터디 |
-| 학과 동아리 | WebWizard를 2023년에 동료들과 다시 세웠고, 2026년 2학기에 신입을 모아 OT를 열었습니다. |
+- **학교 전공.** 2023년에 파이썬 알고리즘 · 웹 · 컴퓨터 개론 · C/C++ 집중 과정, 2026년에 데이터베이스 · 네트워크 · 임베디드 · C++ · 리눅스 · 클라우드 · 소프트웨어 공학. [과목별 정리](https://github.com/gamercross/major-notes)
+- **혼자 잇는 과정.** 수학(이산수학부터, 시작 전) · 원리 책(18장 가운데 2장 씀) · 백엔드 네 단계(2단계 끝). [공부 허브](https://github.com/gamercross/study)
+- **함께 읽기.** 2025년 여름, SUSC 대학연합동아리에서 게임과 AI 논문 읽기 스터디를 했습니다.
+- **학과 동아리.** WebWizard를 2023년에 동료들과 다시 세웠고, 2026년 2학기에 신입을 모아 OT를 열었습니다.
 
 ## 수상
 
-| 상 | 대회와 프로젝트 |
-|---|---|
-| 교내상 1위 | 2026 비교과 연계 창의융합 협력학습 경진대회(우송대학교), DOTCI |
-| 교내상 2위 | 2026년도 제2회 AI·SW 창업아이디어 경진대회(우송대학교), PELOVA |
-| 교내상 2위 | 2026년도 하반기 SW중심대학 오픈소스 AI·SW활용 경진대회(우송대학교), DOTCI |
-| 대외수상 본선 우수상 | 2026 대전 창업 One 클럽 AI 바이브코딩 아이디어 경진대회(한남대학교 HUSS 사업단), Floe |
+- **교내상 1위**, DOTCI. 2026 비교과 연계 창의융합 협력학습 경진대회(우송대학교)
+- **교내상 2위**, PELOVA. 2026년도 제2회 AI·SW 창업아이디어 경진대회(우송대학교)
+- **교내상 2위**, DOTCI. 2026년도 하반기 SW중심대학 오픈소스 AI·SW활용 경진대회(우송대학교)
+- **대외수상 본선 우수상**, Floe. 2026 대전 창업 One 클럽 AI 바이브코딩 아이디어 경진대회(한남대학교 HUSS 사업단)
