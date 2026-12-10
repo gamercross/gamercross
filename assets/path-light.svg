@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="백엔드 과정의 차례: 데이터베이스(2026-1, 끝), 클라우드(2026-2, 수업에서), 원리 이론(다음, 2026.12부터), Java(2027)." font-family="'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<rect width="1200" height="176" fill="#ECEFF6"/>
+<rect x="72" y="47" width="810" height="2" fill="#434C66"/>
+<rect x="72" y="38" width="20" height="20" fill="#1B2238"/>
+<text x="72" y="106" font-size="30" font-weight="700" fill="#1B2238" textLength="158" lengthAdjust="spacingAndGlyphs">데이터베이스</text>
+<text x="72" y="142" font-size="21" font-weight="400" fill="#434C66" textLength="111" lengthAdjust="spacingAndGlyphs">2026-1 · 끝</text>
+<rect x="342" y="38" width="20" height="20" fill="#1B2238"/>
+<text x="342" y="106" font-size="30" font-weight="700" fill="#1B2238" textLength="106" lengthAdjust="spacingAndGlyphs">클라우드</text>
+<text x="342" y="142" font-size="21" font-weight="400" fill="#434C66" textLength="166" lengthAdjust="spacingAndGlyphs">2026-2 · 수업에서</text>
+<rect x="612" y="38" width="20" height="20" fill="#F0DC48" stroke="#1B2238" stroke-width="2"/>
+<text x="612" y="106" font-size="30" font-weight="700" fill="#1B2238" textLength="113" lengthAdjust="spacingAndGlyphs">원리 이론</text>
+<text x="612" y="142" font-size="21" font-weight="400" fill="#434C66" textLength="173" lengthAdjust="spacingAndGlyphs">다음 · 2026.12부터</text>
+<rect x="882" y="38" width="20" height="20" fill="#ECEFF6" stroke="#434C66" stroke-width="2"/>
+<text x="882" y="106" font-size="30" font-weight="700" fill="#1B2238" textLength="69" lengthAdjust="spacingAndGlyphs">Java</text>
+<text x="882" y="142" font-size="21" font-weight="400" fill="#434C66" textLength="50" lengthAdjust="spacingAndGlyphs">2027</text>
+</svg>
