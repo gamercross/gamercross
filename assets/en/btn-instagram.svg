@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="36" viewBox="0 0 130 36"><style>
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.95}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes tilt{0%,100%{transform:rotate(-.8deg)}50%{transform:rotate(.8deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes lamp{0%{opacity:0}5%,30%{opacity:1}40%,100%{opacity:0}}
+@keyframes run{from{stroke-dashoffset:4}to{stroke-dashoffset:-96}}
+@keyframes march{to{stroke-dashoffset:-28}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}20%{opacity:.95}75%{opacity:.5}100%{transform:translateY(-70px);opacity:0}}
+@keyframes zz{0%{transform:translate(0,0);opacity:0}25%{opacity:1}100%{transform:translate(18px,-46px);opacity:0}}
+@keyframes drift{to{transform:translateX(-840px)}}
+@keyframes flame{0%,100%{transform:scale(1,1)}50%{transform:scale(.86,1.14)}}
+@keyframes breathe{0%,100%{opacity:.15}50%{opacity:.85}}
+@keyframes tap{0%,55%,100%{transform:rotate(0)}66%{transform:rotate(-22deg)}78%{transform:rotate(4deg)}}
+@keyframes lift{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-5px)}}
+@keyframes needle{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(28deg)}}
+@keyframes slot{0%{opacity:0}2%,6%{opacity:1}9%,100%{opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><rect width="130" height="36" rx="6" fill="#0D1B3E"/><rect x="2.5" y="2.5" width="125" height="31" rx="4" fill="none" stroke="#D9B26A" stroke-opacity=".55"/><path d="M17 13l4 5-4 5-4-5z" fill="#D9B26A" style="animation:tw 3.2s ease-in-out -0.7s infinite"/><text x="72" y="23" font-family="'Apple SD Gothic Neo',-apple-system,'Noto Sans KR','Malgun Gothic','Segoe UI',sans-serif" font-size="14" font-weight="600" fill="#E8F0FF" data-bg="#0D1B3E" data-w="90" text-anchor="middle">Instagram</text></svg>

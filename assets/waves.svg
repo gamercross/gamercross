@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="80" viewBox="0 0 840 80"><style>
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.95}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes tilt{0%,100%{transform:rotate(-.8deg)}50%{transform:rotate(.8deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes lamp{0%{opacity:0}5%,30%{opacity:1}40%,100%{opacity:0}}
+@keyframes run{from{stroke-dashoffset:4}to{stroke-dashoffset:-96}}
+@keyframes march{to{stroke-dashoffset:-28}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}20%{opacity:.95}75%{opacity:.5}100%{transform:translateY(-70px);opacity:0}}
+@keyframes zz{0%{transform:translate(0,0);opacity:0}25%{opacity:1}100%{transform:translate(18px,-46px);opacity:0}}
+@keyframes drift{to{transform:translateX(-840px)}}
+@keyframes flame{0%,100%{transform:scale(1,1)}50%{transform:scale(.86,1.14)}}
+@keyframes breathe{0%,100%{opacity:.15}50%{opacity:.85}}
+@keyframes tap{0%,55%,100%{transform:rotate(0)}66%{transform:rotate(-22deg)}78%{transform:rotate(4deg)}}
+@keyframes lift{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-5px)}}
+@keyframes needle{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(28deg)}}
+@keyframes slot{0%{opacity:0}2%,6%{opacity:1}9%,100%{opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><path d="M0 34q105 -22 210 0q105 22 210 0q105 -22 210 0q105 22 210 0q105 -22 210 0q105 22 210 0q105 -22 210 0q105 22 210 0V80H0Z" fill="#3D7BFF" opacity=".45" style="animation:drift 22s linear infinite"/><path d="M0 48q105 18 210 0q105 -18 210 0q105 18 210 0q105 -18 210 0q105 18 210 0q105 -18 210 0q105 18 210 0q105 -18 210 0V80H0Z" fill="#1E3A7A" style="animation:drift 15s linear infinite"/></svg>

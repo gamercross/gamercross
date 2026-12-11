@@ -21,6 +21,12 @@ jobs:
           outputs: |
             dist/snake-night.svg?palette=github-dark&color_snake=#BFD9FF&color_dots=#161B22,#1E3A7A,#2D5BC4,#3D7BFF,#8FB8FF
 
+      # 「움직임 줄이기」를 켠 사람에게는 뱀을 멈추고, 밝은 화면에서는 빈 칸을 옅게 칠한다.
+      # snk가 만든 파일은 root 것이라 sudo가 필요하다.
+      - name: Calm motion and light colors
+        run: |
+          sudo sed -i 's|</style>|@media (prefers-reduced-motion:reduce){*{animation:none!important}}@media (prefers-color-scheme:light){:root{--ce:#E6EEFF;--c0:#E6EEFF;--cs:#1E3A7A}}</style>|' dist/snake-night.svg
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
