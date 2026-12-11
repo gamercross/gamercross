@@ -93,12 +93,12 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-6-narrow.svg"><img src="./assets/en/chapter-6.svg" width="100%" alt="Chapter VI: Send a Familiar"></picture></h3>
 
-<a href="https://gamercross.github.io/en/"><img src="https://img.shields.io/badge/Portfolio-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="Portfolio"></a>
-<a href="https://gamercross.github.io/"><img src="https://img.shields.io/badge/Portfolio%20in%20Korean-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="Portfolio in Korean"></a>
-<a href="https://gamercross.github.io/career-roadmap/"><img src="https://img.shields.io/badge/Career%20Roadmap-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="Career Roadmap"></a>
-<a href="https://www.linkedin.com/in/leejaeyeub/"><img src="https://img.shields.io/badge/LinkedIn-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/jaeyeob98/"><img src="https://img.shields.io/badge/Instagram-0D1B3E?style=for-the-badge&logoColor=BFD9FF&logo=instagram" alt="Instagram"></a>
-<a href="https://x.com/gamercross98"><img src="https://img.shields.io/badge/X-0D1B3E?style=for-the-badge&logoColor=BFD9FF&logo=x" alt="X"></a>
+<a href="https://gamercross.github.io/en/"><img src="./assets/en/btn-portfolio.svg" height="36" alt="Portfolio"></a>
+<a href="https://gamercross.github.io/"><img src="./assets/en/btn-portfolio-alt.svg" height="36" alt="Portfolio in Korean"></a>
+<a href="https://gamercross.github.io/career-roadmap/"><img src="./assets/en/btn-roadmap.svg" height="36" alt="Career Roadmap"></a>
+<a href="https://www.linkedin.com/in/leejaeyeub/"><img src="./assets/en/btn-linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/jaeyeob98/"><img src="./assets/en/btn-instagram.svg" height="36" alt="Instagram"></a>
+<a href="https://x.com/gamercross98"><img src="./assets/en/btn-x.svg" height="36" alt="X"></a>
 
 <p>Also on Discord, KakaoTalk, and Reddit.</p>
 

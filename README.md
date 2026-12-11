@@ -6,7 +6,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/hero-narrow.svg"><img src="./assets/ko/hero.svg" width="100%" alt="GAMERCROSS. 디자인과 코드 사이를 걷는 여행자. 어서 오세요, 여행자님. 저는 이재엽(Jae Yeup Lee)입니다. AI 시대에 설계 · 문서 · 지식을 잇는 사람이 된다. 아직은 비전입니다. 지금은 지식 증강을 공부하고 준비하고 있습니다. 천천히 걸으세요. 건너온 길마다 별 하나가 남습니다. 그림: 달밤의 빛나는 꽃밭에 선 프리렌."></picture>
 
-<img src="https://komarev.com/ghpvc/?username=gamercross&label=%EC%A7%80%EB%82%98%EA%B0%84%20%EC%97%AC%ED%96%89%EC%9E%90&color=1E3A7A&style=flat-square" alt="지나간 여행자">
+<img src="https://komarev.com/ghpvc/?username=gamercross&label=%20%20%20%20%20%EC%A7%80%EB%82%98%EA%B0%84%20%EC%97%AC%ED%96%89%EC%9E%90%20%20%20%20%20&color=1E3A7A&style=flat-square" alt="지나간 여행자">
 <img src="https://img.shields.io/badge/%EC%83%81%ED%83%9C-%EC%97%AC%ED%96%89%20%EC%A4%91-D9B26A?style=flat-square&labelColor=0D1B3E" alt="상태: 여행 중">
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/intro-narrow.svg"><img src="./assets/ko/intro.svg" width="100%" alt="여행자 소개. 누구: 우송대학교에서 컴퓨터정보 · 보안을 공부합니다. 고등학교 방송부 총괄 PD와 영상 편집을 거쳐 개발로 왔습니다. 만드는 것: AI와 일할 때 설계 · 문서 · 배운 것이 남게 돕는 도구를 만듭니다. 배우는 법: 만들며 배우고, 낱말 카드를 만들어 꺼내 보며, 설명할 수 있어야 내 것으로 칩니다. 가려는 곳: 개발자로 시작해, 길게는 IT 기획 · 업무 분석 · 설계를 하려 합니다."></picture>
@@ -93,12 +93,12 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-6-narrow.svg"><img src="./assets/ko/chapter-6.svg" width="100%" alt="제6장 사역마 보내기"></picture></h3>
 
-<a href="https://gamercross.github.io/"><img src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="포트폴리오"></a>
-<a href="https://gamercross.github.io/en/"><img src="https://img.shields.io/badge/%EC%98%81%EC%96%B4%20%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="영어 포트폴리오"></a>
-<a href="https://gamercross.github.io/career-roadmap/"><img src="https://img.shields.io/badge/%EC%BB%A4%EB%A6%AC%EC%96%B4%20%EB%A1%9C%EB%93%9C%EB%A7%B5-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="커리어 로드맵"></a>
-<a href="https://www.linkedin.com/in/leejaeyeub/"><img src="https://img.shields.io/badge/LinkedIn-0D1B3E?style=for-the-badge&logoColor=BFD9FF" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/jaeyeob98/"><img src="https://img.shields.io/badge/Instagram-0D1B3E?style=for-the-badge&logoColor=BFD9FF&logo=instagram" alt="Instagram"></a>
-<a href="https://x.com/gamercross98"><img src="https://img.shields.io/badge/X-0D1B3E?style=for-the-badge&logoColor=BFD9FF&logo=x" alt="X"></a>
+<a href="https://gamercross.github.io/"><img src="./assets/ko/btn-portfolio.svg" height="36" alt="포트폴리오"></a>
+<a href="https://gamercross.github.io/en/"><img src="./assets/ko/btn-portfolio-alt.svg" height="36" alt="영어 포트폴리오"></a>
+<a href="https://gamercross.github.io/career-roadmap/"><img src="./assets/ko/btn-roadmap.svg" height="36" alt="커리어 로드맵"></a>
+<a href="https://www.linkedin.com/in/leejaeyeub/"><img src="./assets/ko/btn-linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="https://www.instagram.com/jaeyeob98/"><img src="./assets/ko/btn-instagram.svg" height="36" alt="Instagram"></a>
+<a href="https://x.com/gamercross98"><img src="./assets/ko/btn-x.svg" height="36" alt="X"></a>
 
 <p>디스코드 · 카카오톡 · 레딧에도 있어요.</p>
 
