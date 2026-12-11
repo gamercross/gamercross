@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="66" viewBox="0 0 390 66"><style>
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.95}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes tilt{0%,100%{transform:rotate(-.8deg)}50%{transform:rotate(.8deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes lamp{0%{opacity:0}5%,30%{opacity:1}40%,100%{opacity:0}}
+@keyframes run{from{stroke-dashoffset:4}to{stroke-dashoffset:-96}}
+@keyframes march{to{stroke-dashoffset:-28}}
+@keyframes rise{0%{transform:translateY(0);opacity:0}20%{opacity:.95}75%{opacity:.5}100%{transform:translateY(-70px);opacity:0}}
+@keyframes zz{0%{transform:translate(0,0);opacity:0}25%{opacity:1}100%{transform:translate(18px,-46px);opacity:0}}
+@keyframes drift{to{transform:translateX(-840px)}}
+@keyframes flame{0%,100%{transform:scale(1,1)}50%{transform:scale(.86,1.14)}}
+@keyframes breathe{0%,100%{opacity:.15}50%{opacity:.85}}
+@keyframes tap{0%,55%,100%{transform:rotate(0)}66%{transform:rotate(-22deg)}78%{transform:rotate(4deg)}}
+@keyframes lift{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-5px)}}
+@keyframes needle{0%,100%{transform:rotate(-24deg)}50%{transform:rotate(28deg)}}
+@keyframes slot{0%{opacity:0}2%,6%{opacity:1}9%,100%{opacity:0}}@keyframes glint{0%{transform:translateX(0);opacity:0}8%{opacity:.7}45%{opacity:.7}55%,100%{transform:translateX(250px);opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style><defs><linearGradient id="ng" x1="0" x2="1"><stop offset="0" stop-color="#0D1B3E"/><stop offset=".5" stop-color="#122A5C"/><stop offset="1" stop-color="#0D1B3E"/></linearGradient></defs><path d="M0 0H390L374 33L390 66H0L16 33Z" fill="url(#ng)"/><path d="M24 6H366M24 60H366" stroke="#D9B26A" stroke-opacity=".45"/><circle cx="10.3" cy="39.3" r="1.1" fill="#E8F0FF" opacity=".45" style="animation:tw 4.1s ease-in-out -0.0s infinite"/><circle cx="335.7" cy="54.4" r="0.8" fill="#E8F0FF" opacity=".45" /><circle cx="65.5" cy="12.2" r="1.2" fill="#E8F0FF" opacity=".45" /><circle cx="147.7" cy="12.3" r="0.6" fill="#E8F0FF" opacity=".45" style="animation:tw 3.4s ease-in-out -3.5s infinite"/><circle cx="75.0" cy="49.0" r="1.0" fill="#E8F0FF" opacity=".45" /><circle cx="367.0" cy="19.7" r="0.7" fill="#E8F0FF" opacity=".45" /><circle cx="337.2" cy="21.2" r="1.4" fill="#E8F0FF" opacity=".45" style="animation:tw 4.5s ease-in-out -0.4s infinite"/><circle cx="231.1" cy="15.2" r="0.6" fill="#E8F0FF" opacity=".45" /><circle cx="18.7" cy="49.3" r="1.0" fill="#E8F0FF" opacity=".45" /><circle cx="365.8" cy="21.9" r="0.9" fill="#E8F0FF" opacity=".45" style="animation:tw 3.5s ease-in-out -3.5s infinite"/><circle cx="144.9" cy="51.5" r="1.3" fill="#E8F0FF" opacity=".45" /><circle cx="120" cy="33" r="22" fill="#0D1B3E" stroke="#D9B26A" stroke-width="1.5"/><circle cx="120" cy="33" r="17" fill="none" stroke="#D9B26A" stroke-dasharray="2 5" style="transform-origin:120px 33px;animation:spin 24s linear 0s infinite"/><text x="120" y="38" font-family="'Apple SD Gothic Neo',-apple-system,'Noto Sans KR','Malgun Gothic','Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#F2D9A0" data-bg="#122A5C" text-anchor="middle">1장</text><text x="158" y="41.5" font-family="'AppleMyungjo','Nanum Myeongjo','Noto Serif KR','Batang',serif" font-size="25" font-weight="700" fill="#E8F0FF" data-bg="#122A5C" data-w="140">모험가 기록</text><rect x="40" y="59" width="60" height="2" fill="#F2D9A0" opacity="0" style="animation:glint 8s ease-in-out 0s infinite"/></svg>
