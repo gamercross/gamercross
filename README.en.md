@@ -71,7 +71,7 @@
 <a href="https://gamercross.github.io/en/work/dotci/"><img src="./assets/en/relic-dotci.svg" width="410" alt="DOTCI, Epic. Map · web · team. Effect: A web app for freshmen: reach a campus spot and a senior’s note opens. My part: Team of three · QA · visual design · presenting."></a>
 <img src="./assets/en/relic-pelova.svg" width="410" alt="PELOVA, Epic. Charm · desktop app · team. Effect: A vibe-coding desktop app, built as a team. My part: QA · campus award, 2nd.">
 
-<p><a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">Floe releases</a> · <a href="https://gamercross.github.io/en/work/floe/">About Floe</a> · <a href="https://gamercross.github.io/archi-board/">Archi Board example</a> · <a href="https://gamercross.github.io/en/work/dotci/">About DOTCI</a></p>
+<p><a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">Floe releases</a> · <a href="https://gamercross.github.io/en/work/floe/">About Floe</a><br><a href="https://gamercross.github.io/archi-board/">Archi Board example</a> · <a href="https://gamercross.github.io/en/work/dotci/">About DOTCI</a></p>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/en/guild-narrow.svg"><img src="./assets/en/guild.svg" width="100%" alt="Guild record board. PELOVA: A vibe-coding desktop app, built as a team. My part: QA: checking that what we built actually works. Result: The team placed 2nd (campus award) at Woosong University’s 2nd AI·SW Startup Idea Competition, 2026. Floe: A desktop app that helps people who hand coding to AI finish what they build. My part: Lead of a team of five: direction and AI integration. Result: Outside award: Excellence Award, finals."></picture>
 

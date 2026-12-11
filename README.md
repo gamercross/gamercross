@@ -71,7 +71,7 @@
 <a href="https://gamercross.github.io/work/dotci/"><img src="./assets/ko/relic-dotci.svg" width="410" alt="DOTCI, 영웅. 지도 · 웹 · 팀. 효과: 캠퍼스 장소에 도착하면 선배의 쪽지가 열리는 신입생용 웹. 내 몫: 3인 팀 · QA · 시각 디자인 · 발표."></a>
 <img src="./assets/ko/relic-pelova.svg" width="410" alt="PELOVA, 영웅. 부적 · 데스크톱 앱 · 팀. 효과: 바이브코딩 데스크톱 앱 팀 프로젝트. 내 몫: QA · 교내상 2위.">
 
-<p><a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">Floe 내려받기</a> · <a href="https://gamercross.github.io/work/floe/">Floe 작품 소개</a> · <a href="https://gamercross.github.io/archi-board/">Archi Board 예시</a> · <a href="https://gamercross.github.io/work/dotci/">DOTCI 작품 소개</a></p>
+<p><a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">Floe 내려받기</a> · <a href="https://gamercross.github.io/work/floe/">Floe 작품 소개</a><br><a href="https://gamercross.github.io/archi-board/">Archi Board 예시</a> · <a href="https://gamercross.github.io/work/dotci/">DOTCI 작품 소개</a></p>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/guild-narrow.svg"><img src="./assets/ko/guild.svg" width="100%" alt="의뢰 기록판. PELOVA: 바이브코딩 데스크톱 앱 팀 프로젝트. 내 몫: QA(만든 것이 제대로 도는지 확인하는 일). 결과: 팀은 우송대학교 2026년도 제2회 AI·SW 창업아이디어 경진대회에서 2위(교내상)를 했습니다. Floe: AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 내 몫: 5인 팀 팀장, 총괄과 AI 연동. 결과: 대외수상 본선 우수상."></picture>
 
