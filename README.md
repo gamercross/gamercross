@@ -42,12 +42,15 @@
 
 </div>
 
-**✦ HONORS ✦ 수상**
+<details>
+<summary>✦ HONORS ✦ 자세히 — 수상 넷</summary>
 
 - **교내상 1위**, DOTCI. 2026 비교과 연계 창의융합 협력학습 경진대회(우송대학교)
 - **교내상 2위**, PELOVA. 2026년도 제2회 AI·SW 창업아이디어 경진대회(우송대학교)
 - **교내상 2위**, DOTCI. 2026년도 하반기 SW중심대학 오픈소스 AI·SW활용 경진대회(우송대학교)
 - **대외수상 본선 우수상**, Floe. 2026 대전 창업 One 클럽 AI 바이브코딩 아이디어 경진대회(한남대학교 HUSS 사업단)
+
+</details>
 
 <div align="center">
 
@@ -74,11 +77,23 @@
 
 </div>
 
+1. **옆에서 배움.** AWS 배포는 Floe 팀 과제에서 처음 배웠습니다.
+2. **혼자 해 보는 중.** 코디세이 본과정에서 배포까지 혼자 해 보고 있습니다.
+3. **그 사이 잇기.** 나만의 백엔드 네 단계를 채워 갑니다.
+
+<details>
+<summary>자세히 — 이야기 세 마디</summary>
+
 1. **옆에서 배움.** AWS 배포는 Floe에서 처음 배웠습니다. 클라우드 컴퓨팅 수업의 팀 과제였고, 저는 정하고, 올리고, 발표하는 몫을 맡았습니다. 나머지는 팀으로 했습니다.
 2. **혼자 해 보는 중.** 코디세이 AI 올인원 본과정에서는 혼자 공부해서 배포까지 해 보고 있습니다. 아직 진행 중입니다.
 3. **그 사이 잇기.** 백엔드 네 단계를 스스로 짜서 수업과 제 작업으로 채워 갑니다. 데이터베이스 단계는 수업의 팀 과제인 캠핑카 대여 웹으로 마쳤습니다.
 
+</details>
+
 **✦ CHRONICLES ✦** &nbsp;[Codyssey Chronicle](https://github.com/gamercross/codyssey) · [Study Chronicle](https://github.com/gamercross/study) · [Major Notes](https://github.com/gamercross/major-notes)
+
+<details>
+<summary>자세히 — 코디세이에서 만든 것</summary>
 
 **네이티브에서 만든 것**
 
@@ -89,12 +104,17 @@
 
 **입학연수에서 만든 것** &nbsp;[Docker 작업실](https://github.com/gamercross/codyssey-1-1) · [파이썬 퀴즈 게임](https://github.com/gamercross/codyssey-1-2) · [작은 NPU 시뮬레이터](https://github.com/gamercross/codyssey-1-3)
 
-**스터디와 학교 공부**
+</details>
+
+<details>
+<summary>자세히 — 스터디와 학교 공부</summary>
 
 - **학교 전공.** 2023년에 파이썬 알고리즘 · 웹 · 컴퓨터 개론 · C/C++ 집중 과정, 2026년에 데이터베이스 · 네트워크 · 임베디드 · C++ · 리눅스 · 클라우드 · 소프트웨어 공학. [과목별 정리](https://github.com/gamercross/major-notes)
 - **혼자 잇는 과정.** 수학(이산수학부터, 시작 전) · 원리 책(18장 가운데 2장 씀) · 백엔드 네 단계(2단계 끝). [공부 허브](https://github.com/gamercross/study)
 - **함께 읽기.** 2025년 여름, SUSC 대학연합동아리에서 게임과 AI 논문 읽기 스터디를 했습니다.
 - **학과 동아리.** WebWizard를 2023년에 동료들과 다시 세웠고, 2026년 2학기에 신입을 모아 OT를 열었습니다.
+
+</details>
 
 <div align="center">
 
@@ -114,9 +134,15 @@
 
 </div>
 
+<details>
+<summary>자세히 — PELOVA에서 맡은 일</summary>
+
 PELOVA는 바이브코딩 데스크톱 앱 팀 프로젝트입니다. 저는 QA(만든 것이 제대로 도는지 확인하는 일)를 맡았고, 팀은 우송대학교 2026년도 제2회 AI·SW 창업아이디어 경진대회에서 <strong>2위(교내상)</strong>를 했습니다.
 
-#### ✦ 옆에서 배운 것: Floe 데모를 AWS에 배포
+</details>
+
+<details>
+<summary>자세히 — 옆에서 배운 것: Floe 데모를 AWS에 배포</summary>
 
 팀 과제 가운데 제가 정하고 실행한 부분만 적었습니다.
 
@@ -146,12 +172,14 @@ flowchart TB
 
 Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니다. 결정과 실행, 계정 설정을 맡았습니다.
 
-#### ✦ 이렇게 준비하고 공부했습니다
+**이렇게 준비하고 공부했습니다**
 
 1. **수업 실습으로 바탕 잡기.** EC2 서버, 도메인, 로드 밸런서, RDS, S3와 CloudFront, 그리고 다 쓴 자원 지우기까지 다뤘습니다.
 2. **내 것에 대 보기.** 데모는 정적 파일뿐이라, 서버 없이 S3와 CloudFront로 올렸습니다.
 3. **발표로 설명해 보기.** 왜 이렇게 만들었는지 대본과 예상 질문을 준비했습니다.
 4. **모자란 원리 골라내기.** DNS, TLS, CI/CD처럼 따로 파야 할 원리 일곱을 골랐습니다. [원리 책](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md) 1 · 2장을 써 두었고, 공부는 이제 시작입니다.
+
+</details>
 
 <div align="center">
 
