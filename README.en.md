@@ -13,6 +13,59 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt=""></picture>
 
+<!-- star-map:start -->
+
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/map-narrow.svg"><img src="./assets/en/map.svg" width="100%" alt="Star Map. The stars left on the roads I’ve crossed, gathered into five paths. I AI · Knowledge Systems, II Web · App Services, III Team Work · Awards, IV AI Media · Skills, V Study · Principles Archive."></picture></h3>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/en/path-1-narrow.svg"><img src="./assets/en/path-1.svg" width="100%" alt="First path: AI · Knowledge Systems. Tools that keep design, documents, and knowledge connected when you work with AI."></picture></h4>
+
+<p align="left"><b>Archi Board</b><br>A Claude Code skill that reads code and documents and draws one architecture board<br>My part: Built alone | Open: <a href="https://gamercross.github.io/archi-board/en/">Example board</a> | Code: <a href="https://github.com/gamercross/archi-board">archi-board</a></p>
+<p align="left"><b>Knowledge Engine</b><br>Eight skills that raise records of thought, work, and schedule from information to knowledge<br>My part: Built alone | Open: <a href="https://gamercross.github.io/en/work/knowledge-engine/">About</a> | Code: <a href="https://github.com/gamercross/knowledge-engine">knowledge-engine</a></p>
+<p align="left"><b>Ontology board</b><br>A board of words and the lines between them, so that AI and I use the same word with the same meaning<br>My part: Built alone | Open: <a href="https://gamercross.github.io/how-i-work/ontology-board/">Open the board (in Korean)</a> | Code: <a href="https://github.com/gamercross/gamercross.github.io/tree/main/how-i-work/ontology-board">gamercross.github.io</a></p>
+<p align="left"><b>Dashboard OS · dev workflow</b><br>Two earlier tries: a personal dashboard meant to gather scattered work into knowledge on one screen, and a seven-step dev workflow where each retrospective feeds the next project<br>My part: Built alone | Open: <a href="https://github.com/gamercross/my-setup-proj-story">Dashboard story (in Korean)</a> | Code: <a href="https://github.com/gamercross/my-setup-proj">my-setup-proj</a> · <a href="https://github.com/gamercross/coding-marathon">coding-marathon</a></p>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/en/path-2-narrow.svg"><img src="./assets/en/path-2.svg" width="100%" alt="Second path: Web · App Services. Web and apps built to be used, open at a link."></picture></h4>
+
+<p align="left"><b>CES 2027 prep map</b><br>A prep map that trainees bound for CES 2027 use offline on their phones: finding company booths and showing an online business card (unofficial guide)<br>My part: Built alone | Open: <a href="https://gamercross.github.io/ces-2027/">Open the app (in Korean)</a> | Code: <a href="https://github.com/gamercross/ces-2027">ces-2027</a></p>
+<p align="left"><b>Portfolio · career roadmap</b><br>My site for what I made, my design work, and how I work, plus a roadmap of my career plan<br>My part: Alone (built with AI) | Open: <a href="https://gamercross.github.io/en/">Portfolio</a> · <a href="https://gamercross.github.io/career-roadmap/en/">Roadmap</a> | Code: <a href="https://github.com/gamercross/gamercross.github.io">gamercross.github.io</a> · <a href="https://github.com/gamercross/career-roadmap">career-roadmap</a></p>
+
+<p align="left"><sub>DOTCI is a web service too. It is listed under the third path.</sub></p>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/en/path-3-narrow.svg"><img src="./assets/en/path-3.svg" width="100%" alt="Third path: Team Work · Awards. Built as a team and awarded at competitions."></picture></h4>
+
+<p align="left"><b>Floe</b><br>A desktop app that helps people who hand coding to AI finish what they build. Outside award: Excellence Award, finals (2026)<br>My part: Lead of a team of five · direction · AI integration | Open: <a href="https://gamercross.github.io/en/work/floe/">About</a> · <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">Releases</a> | Code: <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj">Final-Proj</a></p>
+<p align="left"><b>DOTCI</b><br>A web app for freshmen: reach a campus spot and a senior’s note opens. Campus awards: 1st and 2nd (2026)<br>My part: Team of three · QA · visual design · presenting | Open: <a href="https://gamercross.github.io/en/work/dotci/">About</a> | Code: linked from About</p>
+<p align="left"><b>PELOVA</b><br>A vibe-coding desktop app, built as a team. Campus award: 2nd (2026)<br>My part: QA | no public link</p>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/en/path-4-narrow.svg"><img src="./assets/en/path-4.svg" width="100%" alt="Fourth path: AI Media · Skills. Where a sense for design and video meets AI."></picture></h4>
+
+<p align="left"><b>Design · video works</b><br>Posters and broadcast screens for the first Gyeongsang LoL Cup (2022), edited videos from 2020 ~ 2022, and game-channel editing in 2026<br>My part: Head PD of the first cup · running · design · broadcast | Open: <a href="https://gamercross.github.io/en/design/">See the works</a> | Code: <a href="https://github.com/gamercross/design-story">design-story (archived)</a></p>
+<p align="left"><b>AI brand advertisement</b><br>A brand ad made with generative AI from planning through prompts, images, video, audio, and editing (from Codyssey AI Native)<br>My part: Built alone | Code: <a href="https://github.com/gamercross/AI-Brand-Advertisement-Project">AI-Brand-Advertisement-Project</a></p>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/en/path-5-narrow.svg"><img src="./assets/en/path-5.svg" width="100%" alt="Fifth path: Study · Principles Archive. Study records: learned by building, written in my own words."></picture></h4>
+
+<p align="left"><b>Major notes · principles book</b><br>Summaries of my major courses in my own words, and a principles book that digs into what happens beneath the things I built (2 of 18 chapters written)<br>My part: Written alone (drafted with AI) | Open: <a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">Principles book (in Korean)</a> | Code: <a href="https://github.com/gamercross/major-notes">major-notes</a></p>
+<p align="left"><b>Codyssey Chronicle</b><br>A chronicle linking what I built in Codyssey AI Native and AI All-in-One, in order<br>My part: Alone (the final was a team) | Open: <a href="https://github.com/gamercross/codyssey">Open the chronicle</a> | Code: in the bundle below</p>
+<p align="left"><b>Study Chronicle</b><br>A chronicle linking my university courses and self-study tracks, in order<br>My part: Written alone | Open: <a href="https://github.com/gamercross/study">Open the chronicle</a> | Code: <a href="https://github.com/gamercross/study">study</a></p>
+
+</div>
+
+<details>
+<summary>Open the assignment bundle · 14 built in Codyssey · 1 class team assignment</summary>
+
+- **AI tools** [Meeting-notes summary prompt](https://github.com/gamercross/LLM-Prompt-Engineering) · [AI brand advertisement](https://github.com/gamercross/AI-Brand-Advertisement-Project) · [No-code work automation](https://github.com/gamercross/No-Code-Workflow-Automation-Project)
+- **Programs** [Prompt manager app](https://github.com/gamercross/My-Prompt-Manager) · [Travel assistant](https://github.com/gamercross/K-Travel-Assistant) · [Analysis of Seoul temperatures](https://github.com/gamercross/seoul-temperature-analysis) · [AI assistant that knows the data](https://github.com/gamercross/data-ai-assistant)
+- **Trials and comparisons** [Redone with Floe 1](https://github.com/gamercross/test-1) · [Redone with Floe 2](https://github.com/gamercross/test-2) · [Starting-point comparison](https://github.com/gamercross/Final-Proj-Result)
+- **Final** [Team project Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
+- **Entrance training** [Docker workshop](https://github.com/gamercross/codyssey-1-1) · [Python quiz game](https://github.com/gamercross/codyssey-1-2) · [Small NPU simulator](https://github.com/gamercross/codyssey-1-3)
+- **Class team assignment** [Camper rental web app (database class · archived)](https://github.com/gamercross/databasework)
+
+</details>
+
+<div align="center">
+
+<!-- star-map:end -->
+
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-1-narrow.svg"><img src="./assets/en/chapter-1.svg" width="100%" alt="Chapter I: Adventurer Record"></picture></h3>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/en/status-narrow.svg"><img src="./assets/en/status.svg" width="100%" alt="Adventurer Status. GAMERCROSS, Jae Yeup Lee, Third-Class Mage, Adventuring since 2022. HP · coffee 82, MP · focus 64. Attributes: Visual Arts 85 (Illustrator · Photoshop · After Effects · Premiere · XD), Web Incantation 70 (HTML · CSS · JavaScript), Serpent Tongue 60 (Python), Iron Sigil 30 (C++ · in training), Familiar Binding 75 (Claude · Gemini · Antigravity). Now: 2nd year, Computer Information &amp; Security, School of IT Convergence, Woosong University, Codyssey AI All-in-One, cohort 1, main course · in progress."></picture>
@@ -44,21 +97,6 @@
 <p><a href="https://github.com/gamercross/codyssey">Codyssey Chronicle</a> · <a href="https://github.com/gamercross/study">Study Chronicle</a> · <a href="https://github.com/gamercross/major-notes">Major Notes</a></p>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/en/codyssey-narrow.svg"><img src="./assets/en/codyssey.svg" width="100%" alt="Built in Codyssey. From AI Native: AI tools (Meeting-notes summary prompt, AI brand advertisement, No-code work automation), Programs (Prompt manager app, Travel assistant, Analysis of Seoul temperatures, AI assistant that knows the data), Trials and comparisons (Redone with Floe 1, Redone with Floe 2, Starting-point comparison), Final (Team project Floe). From entrance training: Docker workshop, Python quiz game, Small NPU simulator."></picture>
-
-</div>
-
-<details>
-<summary>Open the 14 repositories</summary>
-
-- **AI tools** [Meeting-notes summary prompt](https://github.com/gamercross/LLM-Prompt-Engineering) · [AI brand advertisement](https://github.com/gamercross/AI-Brand-Advertisement-Project) · [No-code work automation](https://github.com/gamercross/No-Code-Workflow-Automation-Project)
-- **Programs** [Prompt manager app](https://github.com/gamercross/My-Prompt-Manager) · [Travel assistant](https://github.com/gamercross/K-Travel-Assistant) · [Analysis of Seoul temperatures](https://github.com/gamercross/seoul-temperature-analysis) · [AI assistant that knows the data](https://github.com/gamercross/data-ai-assistant)
-- **Trials and comparisons** [Redone with Floe 1](https://github.com/gamercross/test-1) · [Redone with Floe 2](https://github.com/gamercross/test-2) · [Starting-point comparison](https://github.com/gamercross/Final-Proj-Result)
-- **Final** [Team project Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
-- **Entrance training** [Docker workshop](https://github.com/gamercross/codyssey-1-1) · [Python quiz game](https://github.com/gamercross/codyssey-1-2) · [Small NPU simulator](https://github.com/gamercross/codyssey-1-3)
-
-</details>
-
-<div align="center">
 
 <picture><source media="(max-width: 600px)" srcset="./assets/en/study-narrow.svg"><img src="./assets/en/study.svg" width="100%" alt="Studies and coursework. Coursework: 2023 Python algorithms, Web, Intro to computing, C/C++ intensive; 2026 Databases, Networks, Embedded, C++, Linux, Cloud, Software engineering. On my own: Math (from discrete math, not started), Principles book (2 of 18 chapters written), Four backend stages (2 stages done). Reading together: In summer 2025 I joined a study on game and AI papers at SUSC, an inter-university club. Department club: In 2023 I revived WebWizard with peers, and in fall 2026 we gathered newcomers and held an orientation."></picture>
 

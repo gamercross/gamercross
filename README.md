@@ -13,6 +13,59 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt=""></picture>
 
+<!-- star-map:start -->
+
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/map-narrow.svg"><img src="./assets/ko/map.svg" width="100%" alt="별 지도. 건너온 길에 남은 별을 다섯 갈래로 모았습니다. 1 AI · 지식 시스템, 2 웹 · 앱 서비스, 3 팀 · 수상작, 4 AI 미디어 · 스킬, 5 공부 · 원리 아카이브."></picture></h3>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-1-narrow.svg"><img src="./assets/ko/path-1.svg" width="100%" alt="첫째 갈래: AI · 지식 시스템. AI와 일할 때 설계 · 문서 · 지식이 남게 잇는 도구."></picture></h4>
+
+<p align="left"><b>Archi Board</b><br>코드와 문서를 읽어 아키텍처 보드 한 장을 그리는 Claude Code 스킬<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/archi-board/">예시 보드</a> | 코드: <a href="https://github.com/gamercross/archi-board">archi-board</a></p>
+<p align="left"><b>Knowledge Engine</b><br>생각 · 작업 · 일정 기록을 정보에서 지식으로 올리는 스킬 여덟<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/work/knowledge-engine/">작품 소개</a> | 코드: <a href="https://github.com/gamercross/knowledge-engine">knowledge-engine</a></p>
+<p align="left"><b>온톨로지 보드</b><br>저와 AI가 같은 낱말을 같은 뜻으로 쓰도록, 낱말과 잇는 줄을 그린 보드<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/how-i-work/ontology-board/">보드 열기</a> | 코드: <a href="https://github.com/gamercross/gamercross.github.io/tree/main/how-i-work/ontology-board">gamercross.github.io</a></p>
+<p align="left"><b>대시보드 OS · 개발 워크플로</b><br>먼저 해 본 둘: 흩어진 일을 한 화면의 지식으로 모으려던 개인 대시보드, 회고가 다음 프로젝트의 자료로 쌓이는 7단계 개발 워크플로<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://github.com/gamercross/my-setup-proj-story">대시보드 이야기</a> | 코드: <a href="https://github.com/gamercross/my-setup-proj">my-setup-proj</a> · <a href="https://github.com/gamercross/coding-marathon">coding-marathon</a></p>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-2-narrow.svg"><img src="./assets/ko/path-2.svg" width="100%" alt="둘째 갈래: 웹 · 앱 서비스. 쓰려고 만들어 주소로 바로 열리는 웹과 앱."></picture></h4>
+
+<p align="left"><b>CES 2027 준비 지도</b><br>CES 2027 연수 참가자가 폰에서 오프라인으로 쓰는 준비 지도. 회사 부스 찾기와 온라인 명함 (비공식 안내)<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/ces-2027/">앱 열기</a> | 코드: <a href="https://github.com/gamercross/ces-2027">ces-2027</a></p>
+<p align="left"><b>포트폴리오 · 커리어 로드맵</b><br>만든 것 · 디자인 · 일하는 법을 싣는 제 사이트와, 진로 계획을 적은 로드맵<br>내 몫: 혼자 (짓는 일은 AI와) | 바로 열기: <a href="https://gamercross.github.io/">포트폴리오</a> · <a href="https://gamercross.github.io/career-roadmap/">로드맵</a> | 코드: <a href="https://github.com/gamercross/gamercross.github.io">gamercross.github.io</a> · <a href="https://github.com/gamercross/career-roadmap">career-roadmap</a></p>
+
+<p align="left"><sub>DOTCI도 웹 서비스입니다. 셋째 갈래에 있습니다.</sub></p>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-3-narrow.svg"><img src="./assets/ko/path-3.svg" width="100%" alt="셋째 갈래: 팀 · 수상작. 팀으로 만들어 대회에서 상을 받은 것."></picture></h4>
+
+<p align="left"><b>Floe</b><br>AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 대외수상 본선 우수상 (2026)<br>내 몫: 5인 팀 팀장 · 총괄 · AI 연동 | 바로 열기: <a href="https://gamercross.github.io/work/floe/">작품 소개</a> · <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">내려받기</a> | 코드: <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj">Final-Proj</a></p>
+<p align="left"><b>DOTCI</b><br>캠퍼스 장소에 도착하면 선배의 쪽지가 열리는 신입생용 웹. 교내상 1위 · 2위 (2026)<br>내 몫: 3인 팀 · QA · 시각 디자인 · 발표 | 바로 열기: <a href="https://gamercross.github.io/work/dotci/">작품 소개</a> | 코드: 작품 소개에 있음</p>
+<p align="left"><b>PELOVA</b><br>바이브코딩 데스크톱 앱 팀 프로젝트. 교내상 2위 (2026)<br>내 몫: QA | 공개 주소 없음</p>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-4-narrow.svg"><img src="./assets/ko/path-4.svg" width="100%" alt="넷째 갈래: AI 미디어 · 스킬. 디자인 · 영상 감각을 AI와 잇는 길."></picture></h4>
+
+<p align="left"><b>디자인 · 영상 작업 모음</b><br>경상롤드컵 제1회(2022)의 포스터와 방송 화면, 2020 ~ 2022년의 편집 영상, 2026년 게임 채널 편집<br>내 몫: 제1회 대회 총괄 PD · 진행 · 디자인 · 방송 | 바로 열기: <a href="https://gamercross.github.io/design/">작품 보기</a> | 코드: <a href="https://github.com/gamercross/design-story">design-story (보관)</a></p>
+<p align="left"><b>AI 브랜드 광고</b><br>기획에서 프롬프트 · 이미지 · 영상 · 소리 · 편집까지 생성형 AI로 만든 브랜드 광고 (코디세이 AI 네이티브에서)<br>내 몫: 혼자 만듦 | 코드: <a href="https://github.com/gamercross/AI-Brand-Advertisement-Project">AI-Brand-Advertisement-Project</a></p>
+
+<h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-5-narrow.svg"><img src="./assets/ko/path-5.svg" width="100%" alt="다섯째 갈래: 공부 · 원리 아카이브. 만들며 배우고 내 말로 적은 공부 기록."></picture></h4>
+
+<p align="left"><b>전공 노트 · 원리 책</b><br>전공 과목을 내 말로 줄인 요약과, 내가 만든 것의 밑에서 일어난 일을 파는 원리 책 (18장 가운데 2장 씀)<br>내 몫: 혼자 씀 (초안은 AI와) | 바로 열기: <a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a> | 코드: <a href="https://github.com/gamercross/major-notes">major-notes</a></p>
+<p align="left"><b>코디세이 기록</b><br>코디세이 AI 네이티브와 AI 올인원에서 만든 것을 차례대로 이은 기록<br>내 몫: 혼자 (파이널은 팀) | 바로 열기: <a href="https://github.com/gamercross/codyssey">기록 열기</a> | 코드: 아래 묶음에</p>
+<p align="left"><b>스터디 기록</b><br>학교 전공 과목과 혼자 잇는 공부를 차례대로 이은 기록<br>내 몫: 혼자 씀 | 바로 열기: <a href="https://github.com/gamercross/study">기록 열기</a> | 코드: <a href="https://github.com/gamercross/study">study</a></p>
+
+</div>
+
+<details>
+<summary>과제 저장소 묶음 열기 · 코디세이에서 만든 것 14 · 수업 팀 과제 1</summary>
+
+- **AI 도구** [회의록 요약 프롬프트](https://github.com/gamercross/LLM-Prompt-Engineering) · [AI 브랜드 광고](https://github.com/gamercross/AI-Brand-Advertisement-Project) · [노코드 업무 자동화](https://github.com/gamercross/No-Code-Workflow-Automation-Project)
+- **프로그램** [프롬프트 관리 앱](https://github.com/gamercross/My-Prompt-Manager) · [여행 도우미](https://github.com/gamercross/K-Travel-Assistant) · [서울 기온 분석](https://github.com/gamercross/seoul-temperature-analysis) · [데이터를 아는 AI 비서](https://github.com/gamercross/data-ai-assistant)
+- **시험과 비교** [Floe로 다시 풀기 1](https://github.com/gamercross/test-1) · [Floe로 다시 풀기 2](https://github.com/gamercross/test-2) · [출발점 비교 실험](https://github.com/gamercross/Final-Proj-Result)
+- **파이널** [팀 프로젝트 Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
+- **입학연수** [Docker 작업실](https://github.com/gamercross/codyssey-1-1) · [파이썬 퀴즈 게임](https://github.com/gamercross/codyssey-1-2) · [작은 NPU 시뮬레이터](https://github.com/gamercross/codyssey-1-3)
+- **수업 팀 과제** [캠핑카 대여 웹 (데이터베이스 수업 · 보관)](https://github.com/gamercross/databasework)
+
+</details>
+
+<div align="center">
+
+<!-- star-map:end -->
+
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-1-narrow.svg"><img src="./assets/ko/chapter-1.svg" width="100%" alt="제1장 모험가 기록"></picture></h3>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/status-narrow.svg"><img src="./assets/ko/status.svg" width="100%" alt="모험가 상태. GAMERCROSS, 이재엽 · Jae Yeup Lee, 3급 마법사, 2022년부터 모험 중. 체력 · 커피 82, 마력 · 집중 64. 능력치: 시각 예술 85 (Illustrator · Photoshop · After Effects · Premiere · XD), 웹 주문 70 (HTML · CSS · JavaScript), 뱀의 말 60 (Python), 강철 문장 30 (C++ · 배우는 중), 사역마 계약 75 (Claude · Gemini · Antigravity). 지금: 우송대학교 IT융합학부 컴퓨터정보 · 보안전공 2학년, 코디세이 AI 올인원 1기 본과정 · 진행 중."></picture>
@@ -44,21 +97,6 @@
 <p><a href="https://github.com/gamercross/codyssey">코디세이 기록</a> · <a href="https://github.com/gamercross/study">스터디 기록</a> · <a href="https://github.com/gamercross/major-notes">전공 노트</a></p>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/codyssey-narrow.svg"><img src="./assets/ko/codyssey.svg" width="100%" alt="코디세이에서 만든 것. 네이티브에서 만든 것: AI 도구 (회의록 요약 프롬프트, AI 브랜드 광고, 노코드 업무 자동화), 프로그램 (프롬프트 관리 앱, 여행 도우미, 서울 기온 분석, 데이터를 아는 AI 비서), 시험과 비교 (Floe로 다시 풀기 1, Floe로 다시 풀기 2, 출발점 비교 실험), 파이널 (팀 프로젝트 Floe). 입학연수에서 만든 것: Docker 작업실, 파이썬 퀴즈 게임, 작은 NPU 시뮬레이터."></picture>
-
-</div>
-
-<details>
-<summary>만든 것 14개의 저장소 열기</summary>
-
-- **AI 도구** [회의록 요약 프롬프트](https://github.com/gamercross/LLM-Prompt-Engineering) · [AI 브랜드 광고](https://github.com/gamercross/AI-Brand-Advertisement-Project) · [노코드 업무 자동화](https://github.com/gamercross/No-Code-Workflow-Automation-Project)
-- **프로그램** [프롬프트 관리 앱](https://github.com/gamercross/My-Prompt-Manager) · [여행 도우미](https://github.com/gamercross/K-Travel-Assistant) · [서울 기온 분석](https://github.com/gamercross/seoul-temperature-analysis) · [데이터를 아는 AI 비서](https://github.com/gamercross/data-ai-assistant)
-- **시험과 비교** [Floe로 다시 풀기 1](https://github.com/gamercross/test-1) · [Floe로 다시 풀기 2](https://github.com/gamercross/test-2) · [출발점 비교 실험](https://github.com/gamercross/Final-Proj-Result)
-- **파이널** [팀 프로젝트 Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
-- **입학연수** [Docker 작업실](https://github.com/gamercross/codyssey-1-1) · [파이썬 퀴즈 게임](https://github.com/gamercross/codyssey-1-2) · [작은 NPU 시뮬레이터](https://github.com/gamercross/codyssey-1-3)
-
-</details>
-
-<div align="center">
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/study-narrow.svg"><img src="./assets/ko/study.svg" width="100%" alt="스터디와 학교 공부. 학교 전공: 2023년 파이썬 알고리즘, 웹, 컴퓨터 개론, C/C++ 집중 과정; 2026년 데이터베이스, 네트워크, 임베디드, C++, 리눅스, 클라우드, 소프트웨어 공학. 혼자 잇는 과정: 수학 (이산수학부터, 시작 전), 원리 책 (18장 가운데 2장 씀), 백엔드 네 단계 (2단계 끝). 함께 읽기: 2025년 여름, SUSC 대학연합동아리에서 게임과 AI 논문 읽기 스터디를 했습니다. 학과 동아리: WebWizard를 2023년에 동료들과 다시 세웠고, 2026년 2학기에 신입을 모아 OT를 열었습니다."></picture>
 
