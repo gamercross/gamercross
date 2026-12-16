@@ -9,6 +9,21 @@
 <img src="https://komarev.com/ghpvc/?username=gamercross&label=%20%20%20%20%20%EC%A7%80%EB%82%98%EA%B0%84%20%EC%97%AC%ED%96%89%EC%9E%90%20%20%20%20%20&color=1E3A7A&style=flat-square" alt="지나간 여행자">
 <img src="https://img.shields.io/badge/%EC%83%81%ED%83%9C-%EC%97%AC%ED%96%89%20%EC%A4%91-D9B26A?style=flat-square&labelColor=0D1B3E" alt="상태: 여행 중">
 
+<!-- five-layers:start -->
+
+<p><b>AI 시대에 설계 · 문서 · 지식을 잇는 사람이 된다.</b><br>지금 향하는 곳은 내 기록에 답하는 서비스입니다. 아직 만드는 중이고, 만든 것을 다섯 층에 놓았습니다.</p>
+
+<table>
+<tr><th>층</th><th>하는 일</th><th>대표</th></tr>
+<tr><td><b>설계</b></td><td>무엇을 왜 만드나</td><td><a href="https://github.com/gamercross/archi-board">archi-board</a></td></tr>
+<tr><td><b>서버</b></td><td>돌아가게 한다</td><td>Java · Spring 서버 · 2027 1학기 · 준비 중</td></tr>
+<tr><td><b>데이터</b></td><td>모으고 증명한다</td><td><a href="https://github.com/gamercross/seoul-temperature-analysis">서울 기온 분석</a></td></tr>
+<tr><td><b>답하기</b></td><td>근거 붙여 답한다</td><td><a href="https://github.com/gamercross/knowledge-engine">knowledge-engine</a></td></tr>
+<tr><td><b>보여 주기</b></td><td>남에게 설명한다</td><td><a href="https://gamercross.github.io/">포트폴리오</a> · <a href="https://gamercross.github.io/career-roadmap/">로드맵</a></td></tr>
+</table>
+
+<!-- five-layers:end -->
+
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/intro-narrow.svg"><img src="./assets/ko/intro.svg" width="100%" alt="여행자 소개. 누구: 우송대학교에서 컴퓨터정보 · 보안을 공부합니다. 고등학교 방송부 총괄 PD와 영상 편집을 거쳐 개발로 왔습니다. 만드는 것: AI와 일할 때 설계 · 문서 · 배운 것이 남게 돕는 도구를 만듭니다. 배우는 법: 만들며 배우고, 낱말 카드를 만들어 꺼내 보며, 설명할 수 있어야 내 것으로 칩니다. 가려는 곳: 개발자로 시작해, 길게는 IT 기획 · 업무 분석 · 설계를 하려 합니다."></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt=""></picture>

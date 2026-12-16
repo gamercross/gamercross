@@ -9,6 +9,21 @@
 <img src="https://komarev.com/ghpvc/?username=gamercross&label=wanderers%20passed%20by&color=1E3A7A&style=flat-square" alt="wanderers passed by">
 <img src="https://img.shields.io/badge/status-on%20a%20journey-D9B26A?style=flat-square&labelColor=0D1B3E" alt="status: on a journey">
 
+<!-- five-layers:start -->
+
+<p><b>Become someone who connects design, documents, and knowledge in the age of AI.</b><br>Where I am heading is a service that answers from my records. It is still in the making, and I placed what I have built on five layers.</p>
+
+<table>
+<tr><th>Layer</th><th>What it does</th><th>Featured</th></tr>
+<tr><td><b>Design</b></td><td>What and why</td><td><a href="https://github.com/gamercross/archi-board">archi-board</a></td></tr>
+<tr><td><b>Server</b></td><td>Make it run</td><td>Java · Spring server · Spring 2027 · preparing</td></tr>
+<tr><td><b>Data</b></td><td>Gather and prove</td><td><a href="https://github.com/gamercross/seoul-temperature-analysis">Seoul temperature analysis</a></td></tr>
+<tr><td><b>Answering</b></td><td>Answer with proof</td><td><a href="https://github.com/gamercross/knowledge-engine">knowledge-engine</a></td></tr>
+<tr><td><b>Showing</b></td><td>Explain to others</td><td><a href="https://gamercross.github.io/en/">Portfolio</a> · <a href="https://gamercross.github.io/career-roadmap/en/">Roadmap</a></td></tr>
+</table>
+
+<!-- five-layers:end -->
+
 <picture><source media="(max-width: 600px)" srcset="./assets/en/intro-narrow.svg"><img src="./assets/en/intro.svg" width="100%" alt="About the traveler. Who: I study computer information and security at Woosong University. I came to development by way of my high school broadcasting club, as head PD and video editor. I served a full term in the Republic of Korea Navy, discharged at the top enlisted conscript rank (byeongjang). What I make: Tools that help design, documents, and lessons stay when you work with AI. How I learn: I learn by building, make word cards and recall them, and count something as mine only when I can explain it. Where I’m headed: I start as a developer. In the long run I want to do IT planning, business analysis, and design."></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt=""></picture>
