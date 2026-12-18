@@ -34,7 +34,7 @@
 
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-1-narrow.svg"><img src="./assets/ko/path-1.svg" width="100%" alt="첫째 갈래: AI · 지식 시스템. AI와 일할 때 설계 · 문서 · 지식이 남게 잇는 도구."></picture></h4>
 
-<p align="left"><b>Archi Board</b><br>코드와 문서를 읽어 아키텍처 보드 한 장을 그리는 Claude Code 스킬<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/archi-board/">예시 보드</a> | 코드: <a href="https://github.com/gamercross/archi-board">archi-board</a></p>
+<p align="left"><b>Archi Board</b><br>코드와 문서를 읽어 아키텍처 보드 한 장을 그리는 Claude Code 스킬. 교내상 우수상 (2026)<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/archi-board/">예시 보드</a> | 코드: <a href="https://github.com/gamercross/archi-board">archi-board</a></p>
 <p align="left"><b>Knowledge Engine</b><br>생각 · 작업 · 일정 기록을 정보에서 지식으로 올리는 스킬 여덟<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/work/knowledge-engine/">작품 소개</a> | 코드: <a href="https://github.com/gamercross/knowledge-engine">knowledge-engine</a></p>
 <p align="left"><b>온톨로지 보드</b><br>저와 AI가 같은 낱말을 같은 뜻으로 쓰도록, 낱말과 잇는 줄을 그린 보드<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/how-i-work/ontology-board/">보드 열기</a> | 코드: <a href="https://github.com/gamercross/gamercross.github.io/tree/main/how-i-work/ontology-board">gamercross.github.io</a></p>
 <p align="left"><b>대시보드 OS · 개발 워크플로</b><br>먼저 해 본 둘: 흩어진 일을 한 화면의 지식으로 모으려던 개인 대시보드, 회고가 다음 프로젝트의 자료로 쌓이는 7단계 개발 워크플로<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://github.com/gamercross/my-setup-proj-story">대시보드 이야기</a> | 코드: <a href="https://github.com/gamercross/my-setup-proj">my-setup-proj</a> · <a href="https://github.com/gamercross/coding-marathon">coding-marathon</a></p>
@@ -85,9 +85,9 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/status-narrow.svg"><img src="./assets/ko/status.svg" width="100%" alt="모험가 상태. GAMERCROSS, 이재엽 · Jae Yeup Lee, 3급 마법사, 2022년부터 모험 중. 체력 · 커피 82, 마력 · 집중 64. 능력치: 시각 예술 85 (Illustrator · Photoshop · After Effects · Premiere · XD), 웹 주문 70 (HTML · CSS · JavaScript), 뱀의 말 60 (Python), 강철 문장 30 (C++ · 배우는 중), 사역마 계약 75 (Claude · Gemini · Antigravity). 지금: 우송대학교 IT융합학부 컴퓨터정보 · 보안전공 2학년, 코디세이 AI 올인원 1기 본과정 · 진행 중."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/ko/license-narrow.svg"><img src="./assets/ko/license.svg" width="100%" alt="대륙 마법 협회. 마법사 자격증. 이름: 이재엽 · Gamercross. 등급: 3급 마법사. 전공: 시각 마법 · 코드 주문. 수료: 코디세이 AI 네이티브 1기 (2026.07 ~ 11), AI 올인원 1기 입학연수 (2026.10 ~ 11). 수련 중: AI 올인원 1기 본과정 · 진행 중. 수상: 교내상 1위 한 번 · 2위 두 번 (우송대학교), 대외수상 본선 우수상 · Floe. 좋아하는 마법: 꽃밭을 피우는 마법. 발급: 2026 · 제 GC-0406호."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/ko/license-narrow.svg"><img src="./assets/ko/license.svg" width="100%" alt="대륙 마법 협회. 마법사 자격증. 이름: 이재엽 · Gamercross. 등급: 3급 마법사. 전공: 시각 마법 · 코드 주문. 수료: 코디세이 AI 네이티브 1기 (2026.07 ~ 11), AI 올인원 1기 입학연수 (2026.10 ~ 11). 수련 중: AI 올인원 1기 본과정 · 진행 중. 수상: 교내상 1위 · 2위 둘 · 우수상 (우송대학교), 대외수상 본선 우수상 · Floe. 좋아하는 마법: 꽃밭을 피우는 마법. 발급: 2026 · 제 GC-0406호."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/ko/awards-narrow.svg"><img src="./assets/ko/awards.svg" width="100%" alt="수상 넷. 교내상 1위, DOTCI, 2026 비교과 연계 창의융합 협력학습 경진대회(우송대학교). 교내상 2위, PELOVA, 2026년도 제2회 AI·SW 창업아이디어 경진대회(우송대학교). 교내상 2위, DOTCI, 2026년도 하반기 SW중심대학 오픈소스 AI·SW활용 경진대회(우송대학교). 대외수상 본선 우수상, Floe, 2026 대전 창업 One 클럽 AI 바이브코딩 아이디어 경진대회(한남대학교 HUSS 사업단)."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/ko/awards-narrow.svg"><img src="./assets/ko/awards.svg" width="100%" alt="수상 다섯. 교내상 1위, DOTCI, 2026 비교과 연계 창의융합 협력학습 경진대회(우송대학교). 교내상 2위, PELOVA, 2026년도 제2회 AI·SW 창업아이디어 경진대회(우송대학교). 교내상 2위, DOTCI, 2026년도 하반기 SW중심대학 오픈소스 AI·SW활용 경진대회(우송대학교). 교내상 우수상, archi-board, 2026학년도 학습법 경진대회(우송대학교). 대외수상 본선 우수상, Floe, 2026 대전 창업 One 클럽 AI 바이브코딩 아이디어 경진대회(한남대학교 HUSS 사업단)."></picture>
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-2-narrow.svg"><img src="./assets/ko/chapter-2.svg" width="100%" alt="제2장 마도서"></picture></h3>
 
