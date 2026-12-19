@@ -38,7 +38,7 @@
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md">Math</a></b></td><td>Weekly plan ready, before week 1 of discrete math</td></tr>
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">Principles book</a></b></td><td>Chapters 1 and 2 of 18 written</td></tr>
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md">Backend</a></b></td><td>Stage 2 done, before the stage 4 theory</td></tr>
-<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/AI%EC%99%80_%EC%9D%BC%ED%95%98%EB%8A%94_%EB%B2%95/README.md">Working with AI</a></b></td><td>First nine experiments, after-numbers still being measured</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/AI%EC%99%80_%EC%9D%BC%ED%95%98%EB%8A%94_%EB%B2%95/README.md">Working with AI</a></b></td><td>First nine experiments, most after-numbers still being measured</td></tr>
 <tr><th colspan="2">What I am working on</th></tr>
 <tr><td><b><a href="https://github.com/gamercross/oreum-gil">Oreum-gil</a></b></td><td>A web app that turns a game character’s season into one mountain trail (<a href="https://oreum-gil.oreum-gil.workers.dev/">open (in Korean)</a>)</td></tr>
 <tr><td><b><a href="https://github.com/gamercross/mascot-motion">mascot-motion</a></b></td><td>An agent skill that makes a short motion graphic from one character</td></tr>
