@@ -24,6 +24,36 @@
 
 <!-- five-layers:end -->
 
+<!-- study-front:start (원본은 major-notes. 과목 · 단계 · 할 것이 바뀌면 원본을 먼저 고친다) -->
+
+<p><b>배운 것 · 하는 일 · 할 것</b><br>과목과 공부 이름을 누르면 제 말로 줄인 글이 열립니다.</p>
+
+<table>
+<tr><th colspan="2">전공 12과목</th></tr>
+<tr><td><b>2023-1</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2023-1/%EC%BB%B4%ED%93%A8%ED%84%B0%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md">컴퓨터프로그래밍</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2023-1/%EC%9B%B9%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md">웹프로그래밍</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2023-1/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EA%B8%B0%EC%88%A0.md">정보통신기술</a></td></tr>
+<tr><td><b>2023 여름</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2023-summer/%EC%9A%B0%EC%86%A1%EB%B9%84%ED%8A%B8%EB%8B%A8%EA%B8%B0%EA%B3%BC%EC%A0%951.md">우송비트단기과정1</a></td></tr>
+<tr><td><b>2026-1</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2026-1/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EA%B5%AC%EC%B6%95.md">데이터베이스구축</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-1/%EC%BB%B4%ED%93%A8%ED%84%B0%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC.md">컴퓨터네트워크</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-1/%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C%EC%8B%9C%EC%8A%A4%ED%85%9C.md">임베디드시스템</a></td></tr>
+<tr><td><b>2026-2</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2026-2/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md">객체지향프로그래밍 (C++)</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C%EC%8B%A4%EC%8A%B5.md">AI컴퓨터운영체제실습</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%BB%B4%ED%93%A8%ED%8C%85.md">클라우드 컴퓨팅</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%8B%9C%EB%8C%80%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99.md">AI 시대 소프트웨어 공학</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AITool%EA%B8%B0%EB%B0%98%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99.md">AITool 기반 소프트웨어 공학</a></td></tr>
+<tr><th colspan="2">혼자 잇는 공부 넷</th></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md">수학</a></b></td><td>주차표 준비, 이산수학 1주 시작 전</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a></b></td><td>18장 가운데 1 · 2장 씀</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md">백엔드</a></b></td><td>2단계 끝, 4단계 원리 이론 시작 전</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/AI%EC%99%80_%EC%9D%BC%ED%95%98%EB%8A%94_%EB%B2%95/README.md">AI와 일하는 법</a></b></td><td>첫 아홉 실험, 뒤 숫자는 재는 중</td></tr>
+<tr><th colspan="2">지금 하는 일</th></tr>
+<tr><td><b><a href="https://github.com/gamercross/oreum-gil">오름길</a></b></td><td>캐릭터 이름을 넣으면 한 시즌이 산길 한 장이 되는 웹 (<a href="https://oreum-gil.oreum-gil.workers.dev/">열기</a>)</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/mascot-motion">mascot-motion</a></b></td><td>캐릭터 하나로 짧은 모션그래픽을 만드는 AI 에이전트 스킬</td></tr>
+<tr><th colspan="2">앞으로 할 것 (정한 것만)</th></tr>
+<tr><td><b>2026 겨울</b></td><td>이산수학, 백엔드 원리 이론 일곱, 자격증 공부 저장소 빈 틀</td></tr>
+<tr><td><b>2027-1</b></td><td>확률과 통계 시작, 네트워크관리사 2급</td></tr>
+<tr><td><b>2027 여름</b></td><td>리눅스마스터 2급 1차, SQLD</td></tr>
+<tr><td><b>2027-2</b></td><td>리눅스마스터 2급 2차, 선형대수 시작, Java 수업과 함께 백엔드 기본기 · 프레임워크 (열리는 학기는 확인 뒤)</td></tr>
+<tr><td><b>2027 겨울</b></td><td>토익 스피킹 첫 시험</td></tr>
+</table>
+
+<p><a href="https://gamercross.github.io/study/">사이트에서 한눈에 보기</a></p>
+
+<!-- study-front:end -->
+
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/intro-narrow.svg"><img src="./assets/ko/intro.svg" width="100%" alt="여행자 소개. 누구: 우송대학교에서 컴퓨터정보 · 보안을 공부합니다. 고등학교 방송부 총괄 PD와 영상 편집을 거쳐 개발로 왔습니다. 만드는 것: AI와 일할 때 설계 · 문서 · 배운 것이 남게 돕는 도구를 만듭니다. 배우는 법: 만들며 배우고, 낱말 카드를 만들어 꺼내 보며, 설명할 수 있어야 내 것으로 칩니다. 가려는 곳: 개발자로 시작해, 길게는 IT 기획 · 업무 분석 · 설계를 하려 합니다."></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt=""></picture>

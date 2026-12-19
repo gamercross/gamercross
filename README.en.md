@@ -24,6 +24,36 @@
 
 <!-- five-layers:end -->
 
+<!-- study-front:start (원본은 major-notes. 과목 · 단계 · 할 것이 바뀌면 원본을 먼저 고친다) -->
+
+<p><b>What I learned, what I am doing, what comes next</b><br>Each course and track opens my own short notes, in Korean.</p>
+
+<table>
+<tr><th colspan="2">Twelve major courses</th></tr>
+<tr><td><b>Spring 2023</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2023-1/%EC%BB%B4%ED%93%A8%ED%84%B0%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md">Computer Programming</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2023-1/%EC%9B%B9%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md">Web Programming</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2023-1/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EA%B8%B0%EC%88%A0.md">Information &amp; Communication Technology</a></td></tr>
+<tr><td><b>Summer 2023</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2023-summer/%EC%9A%B0%EC%86%A1%EB%B9%84%ED%8A%B8%EB%8B%A8%EA%B8%B0%EA%B3%BC%EC%A0%951.md">Woosong Bit Intensive Course 1</a></td></tr>
+<tr><td><b>Spring 2026</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2026-1/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EA%B5%AC%EC%B6%95.md">Database Construction</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-1/%EC%BB%B4%ED%93%A8%ED%84%B0%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC.md">Computer Networks</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-1/%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C%EC%8B%9C%EC%8A%A4%ED%85%9C.md">Embedded Systems</a></td></tr>
+<tr><td><b>Fall 2026</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2026-2/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md">Object-Oriented Programming (C++)</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C%EC%8B%A4%EC%8A%B5.md">AI Computer OS Lab</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%BB%B4%ED%93%A8%ED%8C%85.md">Cloud Computing</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%8B%9C%EB%8C%80%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99.md">Software Engineering in the AI Era</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AITool%EA%B8%B0%EB%B0%98%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99.md">AI-Tool-Based Software Engineering</a></td></tr>
+<tr><th colspan="2">Four tracks on my own</th></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md">Math</a></b></td><td>Weekly plan ready, before week 1 of discrete math</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">Principles book</a></b></td><td>Chapters 1 and 2 of 18 written</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md">Backend</a></b></td><td>Stage 2 done, before the stage 4 theory</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/AI%EC%99%80_%EC%9D%BC%ED%95%98%EB%8A%94_%EB%B2%95/README.md">Working with AI</a></b></td><td>First nine experiments, after-numbers still being measured</td></tr>
+<tr><th colspan="2">What I am working on</th></tr>
+<tr><td><b><a href="https://github.com/gamercross/oreum-gil">Oreum-gil</a></b></td><td>A web app that turns a game character’s season into one mountain trail (<a href="https://oreum-gil.oreum-gil.workers.dev/">open (in Korean)</a>)</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/mascot-motion">mascot-motion</a></b></td><td>An agent skill that makes a short motion graphic from one character</td></tr>
+<tr><th colspan="2">What comes next (decided only)</th></tr>
+<tr><td><b>Winter 2026</b></td><td>Discrete math; seven backend principles; an empty frame for certificate study</td></tr>
+<tr><td><b>Spring 2027</b></td><td>Start probability and statistics; Network Administrator Level 2</td></tr>
+<tr><td><b>Summer 2027</b></td><td>Linux Master Level 2, first exam; SQLD</td></tr>
+<tr><td><b>Fall 2027</b></td><td>Linux Master Level 2, second exam; start linear algebra; backend basics and framework with the Java course (semester to be confirmed)</td></tr>
+<tr><td><b>Winter 2027</b></td><td>First TOEIC Speaking test</td></tr>
+</table>
+
+<p><a href="https://gamercross.github.io/en/study/">See it on my site</a></p>
+
+<!-- study-front:end -->
+
 <picture><source media="(max-width: 600px)" srcset="./assets/en/intro-narrow.svg"><img src="./assets/en/intro.svg" width="100%" alt="About the traveler. Who: I study computer information and security at Woosong University. I came to development by way of my high school broadcasting club, as head PD and video editor. I served a full term in the Republic of Korea Navy, discharged at the top enlisted conscript rank (byeongjang). What I make: Tools that help design, documents, and lessons stay when you work with AI. How I learn: I learn by building, make word cards and recall them, and count something as mine only when I can explain it. Where I’m headed: I start as a developer. In the long run I want to do IT planning, business analysis, and design."></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt=""></picture>
