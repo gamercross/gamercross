@@ -36,8 +36,8 @@
 <tr><td><b>2026-2</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2026-2/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md">객체지향프로그래밍 (C++)</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C%EC%8B%A4%EC%8A%B5.md">AI컴퓨터운영체제실습</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%BB%B4%ED%93%A8%ED%8C%85.md">클라우드 컴퓨팅</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%8B%9C%EB%8C%80%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99.md">AI 시대 소프트웨어 공학</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AITool%EA%B8%B0%EB%B0%98%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99.md">AITool 기반 소프트웨어 공학</a></td></tr>
 <tr><th colspan="2">혼자 잇는 공부 넷</th></tr>
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md">수학</a></b></td><td>주차표 준비, 이산수학 1주 시작 전</td></tr>
-<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a></b></td><td>18장 가운데 1 · 2장 씀</td></tr>
-<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md">백엔드</a></b></td><td>2단계 끝, 4단계 원리 이론 시작 전</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a></b></td><td>18장 가운데 1 ~ 3장 씀</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md">백엔드</a></b></td><td>2단계 끝, 4단계 원리 이론은 자료 준비까지</td></tr>
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/AI%EC%99%80_%EC%9D%BC%ED%95%98%EB%8A%94_%EB%B2%95/README.md">AI와 일하는 법</a></b></td><td>첫 아홉 실험, 뒤 숫자는 대부분 재는 중</td></tr>
 <tr><th colspan="2">지금 하는 일</th></tr>
 <tr><td><b><a href="https://github.com/gamercross/oreum-gil">오름길</a></b></td><td>캐릭터 이름을 넣으면 한 시즌이 산길 한 장이 되는 웹 (<a href="https://oreum-gil.oreum-gil.workers.dev/">열기</a>)</td></tr>
@@ -89,7 +89,7 @@
 
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-5-narrow.svg"><img src="./assets/ko/path-5.svg" width="100%" alt="다섯째 갈래: 공부 · 원리 아카이브. 만들며 배우고 내 말로 적은 공부 기록."></picture></h4>
 
-<p align="left"><b>전공 노트 · 원리 책</b><br>전공 과목을 내 말로 줄인 요약과, 내가 만든 것의 밑에서 일어난 일을 파는 원리 책 (18장 가운데 2장 씀)<br>내 몫: 혼자 씀 (초안은 AI와) | 바로 열기: <a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a> | 코드: <a href="https://github.com/gamercross/major-notes">major-notes</a></p>
+<p align="left"><b>전공 노트 · 원리 책</b><br>전공 과목을 내 말로 줄인 요약과, 내가 만든 것의 밑에서 일어난 일을 파는 원리 책 (18장 가운데 3장 씀)<br>내 몫: 혼자 씀 (초안은 AI와) | 바로 열기: <a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a> | 코드: <a href="https://github.com/gamercross/major-notes">major-notes</a></p>
 <p align="left"><b>코디세이 기록</b><br>코디세이 AI 네이티브와 AI 올인원에서 만든 것을 차례대로 이은 기록<br>내 몫: 혼자, AI도 씀 (파이널은 팀) | 바로 열기: <a href="https://github.com/gamercross/codyssey">기록 열기</a> · <a href="https://gamercross.github.io/study/codyssey-allinone/">올인원에서 배운 것</a> | 코드: 아래 묶음에</p>
 <p align="left"><b>스터디 기록</b><br>학교 전공 과목과 혼자 잇는 공부를 차례대로 이은 기록<br>내 몫: 혼자 씀 | 바로 열기: <a href="https://github.com/gamercross/study">기록 열기</a> | 코드: <a href="https://github.com/gamercross/study">study</a></p>
 
