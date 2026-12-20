@@ -163,7 +163,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/deeds-narrow.svg"><img src="./assets/ko/deeds.svg" width="100%" alt="내가 한 네 가지. 정하기: 배포 길을 먼저 문서로 정하고, 도구마다 맡는 역할을 나눴습니다. 올리기: AWS CloudShell에서 Terraform plan으로 미리 본 뒤 apply를 맡아 처음 배포했습니다. 지키기: 팀원마다 IAM 계정을 나눠 주고 루트에 MFA를 걸었습니다. 막힌 권한은 하나만 더하고, 월 예산 알림을 켰습니다. 말하기: 팀의 PM과 발표를 맡았습니다. Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니다. 결정과 실행, 계정 설정을 맡았습니다."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/ko/stairs-narrow.svg"><img src="./assets/ko/stairs.svg" width="100%" alt="이렇게 준비하고 공부했습니다. 수업 실습으로 바탕 잡기: EC2 서버, 도메인, 로드 밸런서, RDS, S3와 CloudFront, 그리고 다 쓴 자원 지우기까지 다뤘습니다. 내 것에 대 보기: 데모는 정적 파일뿐이라, 서버 없이 S3와 CloudFront로 올렸습니다. 발표로 설명해 보기: 왜 이렇게 만들었는지 대본과 예상 질문을 준비했습니다. 모자란 원리 골라내기: DNS, TLS, CI/CD처럼 따로 파야 할 원리 일곱을 골랐습니다. 원리 책 1 · 2장을 써 두었고, 공부는 이제 시작입니다."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/ko/stairs-narrow.svg"><img src="./assets/ko/stairs.svg" width="100%" alt="이렇게 준비하고 공부했습니다. 수업 실습으로 바탕 잡기: EC2 서버, 도메인, 로드 밸런서, RDS, S3와 CloudFront, 그리고 다 쓴 자원 지우기까지 다뤘습니다. 내 것에 대 보기: 데모는 정적 파일뿐이라, 서버 없이 S3와 CloudFront로 올렸습니다. 발표로 설명해 보기: 왜 이렇게 만들었는지 대본과 예상 질문을 준비했습니다. 모자란 원리 골라내기: DNS, TLS, CI/CD처럼 따로 파야 할 원리 일곱을 골랐습니다. 원리 책 1 ~ 3장을 써 두었고, 공부는 이제 시작입니다."></picture>
 
 <p><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책 보기</a></p>
 
