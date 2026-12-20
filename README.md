@@ -90,7 +90,7 @@
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-5-narrow.svg"><img src="./assets/ko/path-5.svg" width="100%" alt="다섯째 갈래: 공부 · 원리 아카이브. 만들며 배우고 내 말로 적은 공부 기록."></picture></h4>
 
 <p align="left"><b>전공 노트 · 원리 책</b><br>전공 과목을 내 말로 줄인 요약과, 내가 만든 것의 밑에서 일어난 일을 파는 원리 책 (18장 가운데 2장 씀)<br>내 몫: 혼자 씀 (초안은 AI와) | 바로 열기: <a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a> | 코드: <a href="https://github.com/gamercross/major-notes">major-notes</a></p>
-<p align="left"><b>코디세이 기록</b><br>코디세이 AI 네이티브와 AI 올인원에서 만든 것을 차례대로 이은 기록<br>내 몫: 혼자 (파이널은 팀) | 바로 열기: <a href="https://github.com/gamercross/codyssey">기록 열기</a> · <a href="https://gamercross.github.io/study/codyssey-allinone/">올인원에서 배운 것</a> | 코드: 아래 묶음에</p>
+<p align="left"><b>코디세이 기록</b><br>코디세이 AI 네이티브와 AI 올인원에서 만든 것을 차례대로 이은 기록<br>내 몫: 혼자, AI도 씀 (파이널은 팀) | 바로 열기: <a href="https://github.com/gamercross/codyssey">기록 열기</a> · <a href="https://gamercross.github.io/study/codyssey-allinone/">올인원에서 배운 것</a> | 코드: 아래 묶음에</p>
 <p align="left"><b>스터디 기록</b><br>학교 전공 과목과 혼자 잇는 공부를 차례대로 이은 기록<br>내 몫: 혼자 씀 | 바로 열기: <a href="https://github.com/gamercross/study">기록 열기</a> | 코드: <a href="https://github.com/gamercross/study">study</a></p>
 
 </div>
