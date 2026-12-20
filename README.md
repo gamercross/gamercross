@@ -37,7 +37,7 @@
 <tr><th colspan="2">혼자 잇는 공부 넷</th></tr>
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md">수학</a></b></td><td>주차표 준비, 이산수학 1주 시작 전</td></tr>
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a></b></td><td>18장 가운데 1 ~ 3장 씀</td></tr>
-<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md">백엔드</a></b></td><td>2단계 끝, 4단계 원리 이론은 자료 준비까지</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md">백엔드</a></b></td><td>2단계 끝, 4단계 원리 이론은 일곱 가운데 셋의 교재를 준비</td></tr>
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/AI%EC%99%80_%EC%9D%BC%ED%95%98%EB%8A%94_%EB%B2%95/README.md">AI와 일하는 법</a></b></td><td>첫 아홉 실험, 뒤 숫자는 대부분 재는 중</td></tr>
 <tr><th colspan="2">지금 하는 일</th></tr>
 <tr><td><b><a href="https://github.com/gamercross/oreum-gil">오름길</a></b></td><td>캐릭터 이름을 넣으면 한 시즌이 산길 한 장이 되는 웹 (<a href="https://oreum-gil.oreum-gil.workers.dev/">열기</a>)</td></tr>
