@@ -90,19 +90,20 @@
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-5-narrow.svg"><img src="./assets/ko/path-5.svg" width="100%" alt="다섯째 갈래: 공부 · 원리 아카이브. 만들며 배우고 내 말로 적은 공부 기록."></picture></h4>
 
 <p align="left"><b>전공 노트 · 원리 책</b><br>전공 과목을 내 말로 줄인 요약과, 내가 만든 것의 밑에서 일어난 일을 파는 원리 책 (18장 가운데 2장 씀)<br>내 몫: 혼자 씀 (초안은 AI와) | 바로 열기: <a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a> | 코드: <a href="https://github.com/gamercross/major-notes">major-notes</a></p>
-<p align="left"><b>코디세이 기록</b><br>코디세이 AI 네이티브와 AI 올인원에서 만든 것을 차례대로 이은 기록<br>내 몫: 혼자 (파이널은 팀) | 바로 열기: <a href="https://github.com/gamercross/codyssey">기록 열기</a> | 코드: 아래 묶음에</p>
+<p align="left"><b>코디세이 기록</b><br>코디세이 AI 네이티브와 AI 올인원에서 만든 것을 차례대로 이은 기록<br>내 몫: 혼자 (파이널은 팀) | 바로 열기: <a href="https://github.com/gamercross/codyssey">기록 열기</a> · <a href="https://gamercross.github.io/study/codyssey-allinone/">올인원에서 배운 것</a> | 코드: 아래 묶음에</p>
 <p align="left"><b>스터디 기록</b><br>학교 전공 과목과 혼자 잇는 공부를 차례대로 이은 기록<br>내 몫: 혼자 씀 | 바로 열기: <a href="https://github.com/gamercross/study">기록 열기</a> | 코드: <a href="https://github.com/gamercross/study">study</a></p>
 
 </div>
 
 <details>
-<summary>과제 저장소 묶음 열기 · 코디세이에서 만든 것 14 · 수업 팀 과제 1</summary>
+<summary>과제 저장소 묶음 열기 · 코디세이에서 만든 것 15 · 수업 팀 과제 1</summary>
 
 - **AI 도구** [회의록 요약 프롬프트](https://github.com/gamercross/LLM-Prompt-Engineering) · [AI 브랜드 광고](https://github.com/gamercross/AI-Brand-Advertisement-Project) · [노코드 업무 자동화](https://github.com/gamercross/No-Code-Workflow-Automation-Project)
 - **프로그램** [프롬프트 관리 앱](https://github.com/gamercross/My-Prompt-Manager) · [여행 도우미](https://github.com/gamercross/K-Travel-Assistant) · [서울 기온 분석](https://github.com/gamercross/seoul-temperature-analysis) · [데이터를 아는 AI 비서](https://github.com/gamercross/data-ai-assistant)
 - **시험과 비교** [Floe로 다시 풀기 1](https://github.com/gamercross/test-1) · [Floe로 다시 풀기 2](https://github.com/gamercross/test-2) · [출발점 비교 실험](https://github.com/gamercross/Final-Proj-Result)
 - **파이널** [팀 프로젝트 Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
 - **입학연수** [Docker 작업실](https://github.com/gamercross/codyssey-1-1) · [파이썬 퀴즈 게임](https://github.com/gamercross/codyssey-1-2) · [작은 NPU 시뮬레이터](https://github.com/gamercross/codyssey-1-3)
+- **본과정** [나를 소개하는 한 페이지](https://github.com/gamercross/codyssey-allinone-main-1-1)
 - **수업 팀 과제** [캠핑카 대여 웹 (데이터베이스 수업 · 보관)](https://github.com/gamercross/databasework)
 
 </details>

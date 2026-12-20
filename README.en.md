@@ -90,19 +90,20 @@
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/en/path-5-narrow.svg"><img src="./assets/en/path-5.svg" width="100%" alt="Fifth path: Study · Principles Archive. Study records: learned by building, written in my own words."></picture></h4>
 
 <p align="left"><b>Major notes · principles book</b><br>Summaries of my major courses in my own words, and a principles book that digs into what happens beneath the things I built (2 of 18 chapters written)<br>My part: Written alone (drafted with AI) | Open: <a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">Principles book (in Korean)</a> | Code: <a href="https://github.com/gamercross/major-notes">major-notes</a></p>
-<p align="left"><b>Codyssey Chronicle</b><br>A chronicle linking what I built in Codyssey AI Native and AI All-in-One, in order<br>My part: Alone (the final was a team) | Open: <a href="https://github.com/gamercross/codyssey">Open the chronicle</a> | Code: in the bundle below</p>
+<p align="left"><b>Codyssey Chronicle</b><br>A chronicle linking what I built in Codyssey AI Native and AI All-in-One, in order<br>My part: Alone (the final was a team) | Open: <a href="https://github.com/gamercross/codyssey">Open the chronicle</a> · <a href="https://gamercross.github.io/en/study/codyssey-allinone/">Lessons from All-in-One</a> | Code: in the bundle below</p>
 <p align="left"><b>Study Chronicle</b><br>A chronicle linking my university courses and self-study tracks, in order<br>My part: Written alone | Open: <a href="https://github.com/gamercross/study">Open the chronicle</a> | Code: <a href="https://github.com/gamercross/study">study</a></p>
 
 </div>
 
 <details>
-<summary>Open the assignment bundle · 14 built in Codyssey · 1 class team assignment</summary>
+<summary>Open the assignment bundle · 15 built in Codyssey · 1 class team assignment</summary>
 
 - **AI tools** [Meeting-notes summary prompt](https://github.com/gamercross/LLM-Prompt-Engineering) · [AI brand advertisement](https://github.com/gamercross/AI-Brand-Advertisement-Project) · [No-code work automation](https://github.com/gamercross/No-Code-Workflow-Automation-Project)
 - **Programs** [Prompt manager app](https://github.com/gamercross/My-Prompt-Manager) · [Travel assistant](https://github.com/gamercross/K-Travel-Assistant) · [Analysis of Seoul temperatures](https://github.com/gamercross/seoul-temperature-analysis) · [AI assistant that knows the data](https://github.com/gamercross/data-ai-assistant)
 - **Trials and comparisons** [Redone with Floe 1](https://github.com/gamercross/test-1) · [Redone with Floe 2](https://github.com/gamercross/test-2) · [Starting-point comparison](https://github.com/gamercross/Final-Proj-Result)
 - **Final** [Team project Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
 - **Entrance training** [Docker workshop](https://github.com/gamercross/codyssey-1-1) · [Python quiz game](https://github.com/gamercross/codyssey-1-2) · [Small NPU simulator](https://github.com/gamercross/codyssey-1-3)
+- **Main course** [A one-page introduction](https://github.com/gamercross/codyssey-allinone-main-1-1)
 - **Class team assignment** [Camper rental web app (database class · archived)](https://github.com/gamercross/databasework)
 
 </details>
