@@ -144,7 +144,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/codyssey-narrow.svg"><img src="./assets/ko/codyssey.svg" width="100%" alt="코디세이에서 만든 것. 네이티브에서 만든 것: AI 도구 (회의록 요약 프롬프트, AI 브랜드 광고, 노코드 업무 자동화), 프로그램 (프롬프트 관리 앱, 여행 도우미, 서울 기온 분석, 데이터를 아는 AI 비서), 시험과 비교 (Floe로 다시 풀기 1, Floe로 다시 풀기 2, 출발점 비교 실험), 파이널 (팀 프로젝트 Floe). 입학연수에서 만든 것: Docker 작업실, 파이썬 퀴즈 게임, 작은 NPU 시뮬레이터."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/ko/study-narrow.svg"><img src="./assets/ko/study.svg" width="100%" alt="스터디와 학교 공부. 학교 전공: 2023년 파이썬 알고리즘, 웹, 컴퓨터 개론, C/C++ 집중 과정; 2026년 데이터베이스, 네트워크, 임베디드, C++, 리눅스, 클라우드, 소프트웨어 공학. 혼자 잇는 과정: 수학 (이산수학부터, 시작 전), 원리 책 (18장 가운데 2장 씀), 백엔드 네 단계 (2단계 끝). 함께 읽기: 2025년 여름, SUSC 대학연합동아리에서 게임과 AI 논문 읽기 스터디를 했습니다. 학과 동아리: WebWizard를 2023년에 동료들과 다시 세웠고, 2026년 2학기에 신입을 모아 OT를 열었습니다."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/ko/study-narrow.svg"><img src="./assets/ko/study.svg" width="100%" alt="스터디와 학교 공부. 학교 전공: 2023년 파이썬 알고리즘, 웹, 컴퓨터 개론, C/C++ 집중 과정; 2026년 데이터베이스, 네트워크, 임베디드, C++, 리눅스, 클라우드, 소프트웨어 공학. 혼자 잇는 과정: 수학 (이산수학부터, 시작 전), 원리 책 (18장 가운데 3장 씀), 백엔드 네 단계 (2단계 끝). 함께 읽기: 2025년 여름, SUSC 대학연합동아리에서 게임과 AI 논문 읽기 스터디를 했습니다. 학과 동아리: WebWizard를 2023년에 동료들과 다시 세웠고, 2026년 2학기에 신입을 모아 OT를 열었습니다."></picture>
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-4-narrow.svg"><img src="./assets/ko/chapter-4.svg" width="100%" alt="제4장 유물"></picture></h3>
 
