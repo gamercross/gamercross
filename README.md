@@ -36,8 +36,8 @@
 <tr><td><b>2026-2</b></td><td><a href="https://github.com/gamercross/major-notes/blob/main/2026-2/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md">객체지향프로그래밍 (C++)</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C%EC%8B%A4%EC%8A%B5.md">AI컴퓨터운영체제실습</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%BB%B4%ED%93%A8%ED%8C%85.md">클라우드 컴퓨팅</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%8B%9C%EB%8C%80%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99.md">AI 시대 소프트웨어 공학</a> · <a href="https://github.com/gamercross/major-notes/blob/main/2026-2/AITool%EA%B8%B0%EB%B0%98%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99.md">AITool 기반 소프트웨어 공학</a></td></tr>
 <tr><th colspan="2">혼자 잇는 공부 넷</th></tr>
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md">수학</a></b></td><td>주차표 준비, 이산수학 1주 시작 전</td></tr>
-<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a></b></td><td>18장 가운데 1 · 2장 씀</td></tr>
-<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md">백엔드</a></b></td><td>2단계 끝, 4단계 원리 이론 시작 전</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a></b></td><td>18장 가운데 1 ~ 3장 씀</td></tr>
+<tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md">백엔드</a></b></td><td>2단계 끝, 4단계 원리 이론은 일곱 가운데 셋의 교재를 준비</td></tr>
 <tr><td><b><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/AI%EC%99%80_%EC%9D%BC%ED%95%98%EB%8A%94_%EB%B2%95/README.md">AI와 일하는 법</a></b></td><td>첫 아홉 실험, 뒤 숫자는 대부분 재는 중</td></tr>
 <tr><th colspan="2">지금 하는 일</th></tr>
 <tr><td><b><a href="https://github.com/gamercross/oreum-gil">오름길</a></b></td><td>캐릭터 이름을 넣으면 한 시즌이 산길 한 장이 되는 웹 (<a href="https://oreum-gil.oreum-gil.workers.dev/">열기</a>)</td></tr>
@@ -89,20 +89,21 @@
 
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-5-narrow.svg"><img src="./assets/ko/path-5.svg" width="100%" alt="다섯째 갈래: 공부 · 원리 아카이브. 만들며 배우고 내 말로 적은 공부 기록."></picture></h4>
 
-<p align="left"><b>전공 노트 · 원리 책</b><br>전공 과목을 내 말로 줄인 요약과, 내가 만든 것의 밑에서 일어난 일을 파는 원리 책 (18장 가운데 2장 씀)<br>내 몫: 혼자 씀 (초안은 AI와) | 바로 열기: <a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a> | 코드: <a href="https://github.com/gamercross/major-notes">major-notes</a></p>
-<p align="left"><b>코디세이 기록</b><br>코디세이 AI 네이티브와 AI 올인원에서 만든 것을 차례대로 이은 기록<br>내 몫: 혼자 (파이널은 팀) | 바로 열기: <a href="https://github.com/gamercross/codyssey">기록 열기</a> | 코드: 아래 묶음에</p>
+<p align="left"><b>전공 노트 · 원리 책</b><br>전공 과목을 내 말로 줄인 요약과, 내가 만든 것의 밑에서 일어난 일을 파는 원리 책 (18장 가운데 3장 씀)<br>내 몫: 혼자 씀 (초안은 AI와) | 바로 열기: <a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책</a> | 코드: <a href="https://github.com/gamercross/major-notes">major-notes</a></p>
+<p align="left"><b>코디세이 기록</b><br>코디세이 AI 네이티브와 AI 올인원에서 만든 것을 차례대로 이은 기록<br>내 몫: 혼자, AI도 씀 (파이널은 팀) | 바로 열기: <a href="https://github.com/gamercross/codyssey">기록 열기</a> · <a href="https://gamercross.github.io/study/codyssey-allinone/">올인원에서 배운 것</a> | 코드: 아래 묶음에</p>
 <p align="left"><b>스터디 기록</b><br>학교 전공 과목과 혼자 잇는 공부를 차례대로 이은 기록<br>내 몫: 혼자 씀 | 바로 열기: <a href="https://github.com/gamercross/study">기록 열기</a> | 코드: <a href="https://github.com/gamercross/study">study</a></p>
 
 </div>
 
 <details>
-<summary>과제 저장소 묶음 열기 · 코디세이에서 만든 것 14 · 수업 팀 과제 1</summary>
+<summary>과제 저장소 묶음 열기 · 코디세이에서 만든 것 15 · 수업 팀 과제 1</summary>
 
 - **AI 도구** [회의록 요약 프롬프트](https://github.com/gamercross/LLM-Prompt-Engineering) · [AI 브랜드 광고](https://github.com/gamercross/AI-Brand-Advertisement-Project) · [노코드 업무 자동화](https://github.com/gamercross/No-Code-Workflow-Automation-Project)
 - **프로그램** [프롬프트 관리 앱](https://github.com/gamercross/My-Prompt-Manager) · [여행 도우미](https://github.com/gamercross/K-Travel-Assistant) · [서울 기온 분석](https://github.com/gamercross/seoul-temperature-analysis) · [데이터를 아는 AI 비서](https://github.com/gamercross/data-ai-assistant)
 - **시험과 비교** [Floe로 다시 풀기 1](https://github.com/gamercross/test-1) · [Floe로 다시 풀기 2](https://github.com/gamercross/test-2) · [출발점 비교 실험](https://github.com/gamercross/Final-Proj-Result)
 - **파이널** [팀 프로젝트 Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
 - **입학연수** [Docker 작업실](https://github.com/gamercross/codyssey-1-1) · [파이썬 퀴즈 게임](https://github.com/gamercross/codyssey-1-2) · [작은 NPU 시뮬레이터](https://github.com/gamercross/codyssey-1-3)
+- **본과정** [나를 소개하는 한 페이지](https://github.com/gamercross/codyssey-allinone-main-1-1)
 - **수업 팀 과제** [캠핑카 대여 웹 (데이터베이스 수업 · 보관)](https://github.com/gamercross/databasework)
 
 </details>
@@ -143,7 +144,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/codyssey-narrow.svg"><img src="./assets/ko/codyssey.svg" width="100%" alt="코디세이에서 만든 것. 네이티브에서 만든 것: AI 도구 (회의록 요약 프롬프트, AI 브랜드 광고, 노코드 업무 자동화), 프로그램 (프롬프트 관리 앱, 여행 도우미, 서울 기온 분석, 데이터를 아는 AI 비서), 시험과 비교 (Floe로 다시 풀기 1, Floe로 다시 풀기 2, 출발점 비교 실험), 파이널 (팀 프로젝트 Floe). 입학연수에서 만든 것: Docker 작업실, 파이썬 퀴즈 게임, 작은 NPU 시뮬레이터."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/ko/study-narrow.svg"><img src="./assets/ko/study.svg" width="100%" alt="스터디와 학교 공부. 학교 전공: 2023년 파이썬 알고리즘, 웹, 컴퓨터 개론, C/C++ 집중 과정; 2026년 데이터베이스, 네트워크, 임베디드, C++, 리눅스, 클라우드, 소프트웨어 공학. 혼자 잇는 과정: 수학 (이산수학부터, 시작 전), 원리 책 (18장 가운데 2장 씀), 백엔드 네 단계 (2단계 끝). 함께 읽기: 2025년 여름, SUSC 대학연합동아리에서 게임과 AI 논문 읽기 스터디를 했습니다. 학과 동아리: WebWizard를 2023년에 동료들과 다시 세웠고, 2026년 2학기에 신입을 모아 OT를 열었습니다."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/ko/study-narrow.svg"><img src="./assets/ko/study.svg" width="100%" alt="스터디와 학교 공부. 학교 전공: 2023년 파이썬 알고리즘, 웹, 컴퓨터 개론, C/C++ 집중 과정; 2026년 데이터베이스, 네트워크, 임베디드, C++, 리눅스, 클라우드, 소프트웨어 공학. 혼자 잇는 과정: 수학 (이산수학부터, 시작 전), 원리 책 (18장 가운데 3장 씀), 백엔드 네 단계 (2단계 끝). 함께 읽기: 2025년 여름, SUSC 대학연합동아리에서 게임과 AI 논문 읽기 스터디를 했습니다. 학과 동아리: WebWizard를 2023년에 동료들과 다시 세웠고, 2026년 2학기에 신입을 모아 OT를 열었습니다."></picture>
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-4-narrow.svg"><img src="./assets/ko/chapter-4.svg" width="100%" alt="제4장 유물"></picture></h3>
 
@@ -162,7 +163,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/deeds-narrow.svg"><img src="./assets/ko/deeds.svg" width="100%" alt="내가 한 네 가지. 정하기: 배포 길을 먼저 문서로 정하고, 도구마다 맡는 역할을 나눴습니다. 올리기: AWS CloudShell에서 Terraform plan으로 미리 본 뒤 apply를 맡아 처음 배포했습니다. 지키기: 팀원마다 IAM 계정을 나눠 주고 루트에 MFA를 걸었습니다. 막힌 권한은 하나만 더하고, 월 예산 알림을 켰습니다. 말하기: 팀의 PM과 발표를 맡았습니다. Terraform 코드와 배포 스크립트는 AI(Claude)와 함께 만들었습니다. 결정과 실행, 계정 설정을 맡았습니다."></picture>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/ko/stairs-narrow.svg"><img src="./assets/ko/stairs.svg" width="100%" alt="이렇게 준비하고 공부했습니다. 수업 실습으로 바탕 잡기: EC2 서버, 도메인, 로드 밸런서, RDS, S3와 CloudFront, 그리고 다 쓴 자원 지우기까지 다뤘습니다. 내 것에 대 보기: 데모는 정적 파일뿐이라, 서버 없이 S3와 CloudFront로 올렸습니다. 발표로 설명해 보기: 왜 이렇게 만들었는지 대본과 예상 질문을 준비했습니다. 모자란 원리 골라내기: DNS, TLS, CI/CD처럼 따로 파야 할 원리 일곱을 골랐습니다. 원리 책 1 · 2장을 써 두었고, 공부는 이제 시작입니다."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/ko/stairs-narrow.svg"><img src="./assets/ko/stairs.svg" width="100%" alt="이렇게 준비하고 공부했습니다. 수업 실습으로 바탕 잡기: EC2 서버, 도메인, 로드 밸런서, RDS, S3와 CloudFront, 그리고 다 쓴 자원 지우기까지 다뤘습니다. 내 것에 대 보기: 데모는 정적 파일뿐이라, 서버 없이 S3와 CloudFront로 올렸습니다. 발표로 설명해 보기: 왜 이렇게 만들었는지 대본과 예상 질문을 준비했습니다. 모자란 원리 골라내기: DNS, TLS, CI/CD처럼 따로 파야 할 원리 일곱을 골랐습니다. 원리 책 1 ~ 3장을 써 두었고, 공부는 이제 시작입니다."></picture>
 
 <p><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책 보기</a></p>
 
