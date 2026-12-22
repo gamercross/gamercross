@@ -18,7 +18,7 @@
 <tr><td><b>설계</b></td><td>무엇을 왜 만드나</td><td><a href="https://github.com/gamercross/archi-board">archi-board</a></td></tr>
 <tr><td><b>서버</b></td><td>돌아가게 한다</td><td>Java · Spring 서버 · 2027 1학기 · 준비 중</td></tr>
 <tr><td><b>데이터</b></td><td>모으고 증명한다</td><td><a href="https://github.com/gamercross/seoul-temperature-analysis">서울 기온 분석</a></td></tr>
-<tr><td><b>답하기</b></td><td>근거 붙여 답한다</td><td><a href="https://github.com/gamercross/knowledge-engine">knowledge-engine</a></td></tr>
+<tr><td><b>답하기</b></td><td>근거 붙여 답한다</td><td><a href="https://gamercross.github.io/work/knowledge-engine/">knowledge-engine</a></td></tr>
 <tr><td><b>보여 주기</b></td><td>남에게 설명한다</td><td><a href="https://gamercross.github.io/">포트폴리오</a> · <a href="https://gamercross.github.io/career-roadmap/">로드맵</a></td></tr>
 </table>
 
@@ -65,9 +65,9 @@
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-1-narrow.svg"><img src="./assets/ko/path-1.svg" width="100%" alt="첫째 갈래: AI · 지식 시스템. AI와 일할 때 설계 · 문서 · 지식이 남게 잇는 도구."></picture></h4>
 
 <p align="left"><b>Archi Board</b><br>코드와 문서를 읽어 아키텍처 보드 한 장을 그리는 Claude Code 스킬. 교내상 우수상 (2026)<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/archi-board/">예시 보드</a> | 코드: <a href="https://github.com/gamercross/archi-board">archi-board</a></p>
-<p align="left"><b>Knowledge Engine</b><br>생각 · 작업 · 일정 기록을 정보에서 지식으로 올리는 스킬 여덟<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/work/knowledge-engine/">작품 소개</a> | 코드: <a href="https://github.com/gamercross/knowledge-engine">knowledge-engine</a></p>
+<p align="left"><b>Knowledge Engine</b><br>생각 · 작업 · 일정 기록을 정보에서 지식으로 올리는 스킬 여덟<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/work/knowledge-engine/">작품 소개</a> | 저장소는 비공개입니다</p>
 <p align="left"><b>온톨로지 보드</b><br>저와 AI가 같은 낱말을 같은 뜻으로 쓰도록, 낱말과 잇는 줄을 그린 보드<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://gamercross.github.io/how-i-work/ontology-board/">보드 열기</a> | 코드: <a href="https://github.com/gamercross/gamercross.github.io/tree/main/how-i-work/ontology-board">gamercross.github.io</a></p>
-<p align="left"><b>대시보드 OS · 개발 워크플로</b><br>먼저 해 본 둘: 흩어진 일을 한 화면의 지식으로 모으려던 개인 대시보드, 회고가 다음 프로젝트의 자료로 쌓이는 7단계 개발 워크플로<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://github.com/gamercross/my-setup-proj-story">대시보드 이야기</a> | 코드: <a href="https://github.com/gamercross/my-setup-proj">my-setup-proj</a> · <a href="https://github.com/gamercross/coding-marathon">coding-marathon</a></p>
+<p align="left"><b>대시보드 OS · 개발 워크플로</b><br>먼저 해 본 둘: 흩어진 일을 한 화면의 지식으로 모으려던 개인 대시보드, 회고가 다음 프로젝트의 자료로 쌓이는 7단계 개발 워크플로<br>내 몫: 혼자 만듦 | 바로 열기: <a href="https://github.com/gamercross/my-setup-proj-story">대시보드 이야기</a> | 코드: my-setup-proj · coding-marathon (저장소는 비공개입니다)</p>
 
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-2-narrow.svg"><img src="./assets/ko/path-2.svg" width="100%" alt="둘째 갈래: 웹 · 앱 서비스. 쓰려고 만들어 주소로 바로 열리는 웹과 앱."></picture></h4>
 
@@ -151,7 +151,7 @@
 <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/ko/relic-final-proj-narrow.svg"><img src="./assets/ko/relic-final-proj.svg" width="100%" alt="Floe, 전설. 배 · 데스크톱 앱 · 팀. 효과: AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 내 몫: 5인 팀 팀장 · 총괄 · AI 연동."></picture></a>
 
 <a href="https://github.com/gamercross/archi-board"><img src="./assets/ko/relic-archi-board.svg" width="410" alt="Archi Board, 전설. 주문서 · Claude Code 스킬. 효과: 코드와 문서를 읽어 아키텍처 보드 한 장을 그리는 스킬. 내 몫: 혼자 만듦."></a>
-<a href="https://github.com/gamercross/knowledge-engine"><img src="./assets/ko/relic-knowledge-engine.svg" width="410" alt="Knowledge Engine, 영웅. 서책 · Claude Code 스킬. 효과: 생각 · 작업 · 일정 기록을 정보에서 지식으로 올리는 스킬 여덟. 내 몫: 혼자 만듦."></a>
+<a href="https://gamercross.github.io/work/knowledge-engine/"><img src="./assets/ko/relic-knowledge-engine.svg" width="410" alt="Knowledge Engine, 영웅. 서책 · Claude Code 스킬. 효과: 생각 · 작업 · 일정 기록을 정보에서 지식으로 올리는 스킬 여덟. 내 몫: 혼자 만듦."></a>
 <a href="https://gamercross.github.io/work/dotci/"><img src="./assets/ko/relic-dotci.svg" width="410" alt="DOTCI, 영웅. 지도 · 웹 · 팀. 효과: 캠퍼스 장소에 도착하면 선배의 쪽지가 열리는 신입생용 웹. 내 몫: 3인 팀 · QA · 시각 디자인 · 발표."></a>
 <img src="./assets/ko/relic-pelova.svg" width="410" alt="PELOVA, 영웅. 부적 · 데스크톱 앱 · 팀. 효과: 바이브코딩 데스크톱 앱 팀 프로젝트. 내 몫: QA · 교내상 2위.">
 

@@ -18,7 +18,7 @@
 <tr><td><b>Design</b></td><td>What and why</td><td><a href="https://github.com/gamercross/archi-board">archi-board</a></td></tr>
 <tr><td><b>Server</b></td><td>Make it run</td><td>Java · Spring server · Spring 2027 · preparing</td></tr>
 <tr><td><b>Data</b></td><td>Gather and prove</td><td><a href="https://github.com/gamercross/seoul-temperature-analysis">Seoul temperature analysis</a></td></tr>
-<tr><td><b>Answering</b></td><td>Answer with proof</td><td><a href="https://github.com/gamercross/knowledge-engine">knowledge-engine</a></td></tr>
+<tr><td><b>Answering</b></td><td>Answer with proof</td><td><a href="https://gamercross.github.io/en/work/knowledge-engine/">knowledge-engine</a></td></tr>
 <tr><td><b>Showing</b></td><td>Explain to others</td><td><a href="https://gamercross.github.io/en/">Portfolio</a> · <a href="https://gamercross.github.io/career-roadmap/en/">Roadmap</a></td></tr>
 </table>
 
@@ -65,9 +65,9 @@
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/en/path-1-narrow.svg"><img src="./assets/en/path-1.svg" width="100%" alt="First path: AI · Knowledge Systems. Tools that keep design, documents, and knowledge connected when you work with AI."></picture></h4>
 
 <p align="left"><b>Archi Board</b><br>A Claude Code skill that reads code and documents and draws one architecture board. Campus award: Excellence Award (2026)<br>My part: Built alone | Open: <a href="https://gamercross.github.io/archi-board/en/">Example board</a> | Code: <a href="https://github.com/gamercross/archi-board">archi-board</a></p>
-<p align="left"><b>Knowledge Engine</b><br>Eight skills that raise records of thought, work, and schedule from information to knowledge<br>My part: Built alone | Open: <a href="https://gamercross.github.io/en/work/knowledge-engine/">About</a> | Code: <a href="https://github.com/gamercross/knowledge-engine">knowledge-engine</a></p>
+<p align="left"><b>Knowledge Engine</b><br>Eight skills that raise records of thought, work, and schedule from information to knowledge<br>My part: Built alone | Open: <a href="https://gamercross.github.io/en/work/knowledge-engine/">About</a> | The repository is private.</p>
 <p align="left"><b>Ontology board</b><br>A board of words and the lines between them, so that AI and I use the same word with the same meaning<br>My part: Built alone | Open: <a href="https://gamercross.github.io/how-i-work/ontology-board/">Open the board (in Korean)</a> | Code: <a href="https://github.com/gamercross/gamercross.github.io/tree/main/how-i-work/ontology-board">gamercross.github.io</a></p>
-<p align="left"><b>Dashboard OS · dev workflow</b><br>Two earlier tries: a personal dashboard meant to gather scattered work into knowledge on one screen, and a seven-step dev workflow where each retrospective feeds the next project<br>My part: Built alone | Open: <a href="https://github.com/gamercross/my-setup-proj-story">Dashboard story (in Korean)</a> | Code: <a href="https://github.com/gamercross/my-setup-proj">my-setup-proj</a> · <a href="https://github.com/gamercross/coding-marathon">coding-marathon</a></p>
+<p align="left"><b>Dashboard OS · dev workflow</b><br>Two earlier tries: a personal dashboard meant to gather scattered work into knowledge on one screen, and a seven-step dev workflow where each retrospective feeds the next project<br>My part: Built alone | Open: <a href="https://github.com/gamercross/my-setup-proj-story">Dashboard story (in Korean)</a> | Code: my-setup-proj · coding-marathon (the repositories are private)</p>
 
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/en/path-2-narrow.svg"><img src="./assets/en/path-2.svg" width="100%" alt="Second path: Web · App Services. Web and apps built to be used, open at a link."></picture></h4>
 
@@ -151,7 +151,7 @@
 <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/en/relic-final-proj-narrow.svg"><img src="./assets/en/relic-final-proj.svg" width="100%" alt="Floe, Legendary. Vessel · desktop app · team. Effect: A desktop app that helps people who hand coding to AI finish what they build. My part: Lead of a team of five · direction · AI integration."></picture></a>
 
 <a href="https://github.com/gamercross/archi-board"><img src="./assets/en/relic-archi-board.svg" width="410" alt="Archi Board, Legendary. Spellbook · Claude Code skill. Effect: A skill that reads code and documents and draws one architecture board. My part: Built alone."></a>
-<a href="https://github.com/gamercross/knowledge-engine"><img src="./assets/en/relic-knowledge-engine.svg" width="410" alt="Knowledge Engine, Epic. Tome · Claude Code skills. Effect: Eight skills that raise records of thought, work, and schedule from information to knowledge. My part: Built alone."></a>
+<a href="https://gamercross.github.io/en/work/knowledge-engine/"><img src="./assets/en/relic-knowledge-engine.svg" width="410" alt="Knowledge Engine, Epic. Tome · Claude Code skills. Effect: Eight skills that raise records of thought, work, and schedule from information to knowledge. My part: Built alone."></a>
 <a href="https://gamercross.github.io/en/work/dotci/"><img src="./assets/en/relic-dotci.svg" width="410" alt="DOTCI, Epic. Map · web · team. Effect: A web app for freshmen: reach a campus spot and a senior’s note opens. My part: Team of three · QA · visual design · presenting."></a>
 <img src="./assets/en/relic-pelova.svg" width="410" alt="PELOVA, Epic. Charm · desktop app · team. Effect: A vibe-coding desktop app, built as a team. My part: QA · campus award, 2nd.">
 
