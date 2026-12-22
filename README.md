@@ -16,7 +16,7 @@
 <table>
 <tr><th>층</th><th>하는 일</th><th>대표</th></tr>
 <tr><td><b>설계</b></td><td>무엇을 왜 만드나</td><td><a href="https://github.com/gamercross/archi-board">archi-board</a></td></tr>
-<tr><td><b>서버</b></td><td>돌아가게 한다</td><td>Java · Spring 서버 · 2027 1학기 · 준비 중</td></tr>
+<tr><td><b>서버</b></td><td>돌아가게 한다</td><td>Java · Spring 서버 · 2027 · 준비 중</td></tr>
 <tr><td><b>데이터</b></td><td>모으고 증명한다</td><td><a href="https://github.com/gamercross/seoul-temperature-analysis">서울 기온 분석</a></td></tr>
 <tr><td><b>답하기</b></td><td>근거 붙여 답한다</td><td><a href="https://gamercross.github.io/work/knowledge-engine/">knowledge-engine</a></td></tr>
 <tr><td><b>보여 주기</b></td><td>남에게 설명한다</td><td><a href="https://gamercross.github.io/">포트폴리오</a> · <a href="https://gamercross.github.io/career-roadmap/">로드맵</a></td></tr>
@@ -78,7 +78,7 @@
 
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/ko/path-3-narrow.svg"><img src="./assets/ko/path-3.svg" width="100%" alt="셋째 갈래: 팀 · 수상작. 팀으로 만들어 대회에서 상을 받은 것."></picture></h4>
 
-<p align="left"><b>Floe</b><br>AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 대외수상 본선 우수상 (2026)<br>내 몫: 5인 팀 팀장 · 총괄 · AI 연동 | 바로 열기: <a href="https://gamercross.github.io/work/floe/">작품 소개</a> · <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">내려받기</a> | 코드: <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj">Final-Proj</a></p>
+<p align="left"><b>Floe</b><br>AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 대외수상 본선 우수상 (2026)<br>내 몫: 4인 팀 팀장 · 총괄 · AI 연동 | 바로 열기: <a href="https://gamercross.github.io/work/floe/">작품 소개</a> · <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">내려받기</a> | 코드: <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj">Final-Proj</a></p>
 <p align="left"><b>DOTCI</b><br>캠퍼스 장소에 도착하면 선배의 쪽지가 열리는 신입생용 웹. 교내상 1위 · 2위 (2026)<br>내 몫: 3인 팀 · QA · 시각 디자인 · 발표 | 바로 열기: <a href="https://gamercross.github.io/work/dotci/">작품 소개</a> | 코드: 작품 소개에 있음</p>
 <p align="left"><b>PELOVA</b><br>바이브코딩 데스크톱 앱 팀 프로젝트. 교내상 2위 (2026)<br>내 몫: QA | 공개 주소 없음</p>
 
@@ -148,7 +148,7 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-4-narrow.svg"><img src="./assets/ko/chapter-4.svg" width="100%" alt="제4장 유물"></picture></h3>
 
-<a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/ko/relic-final-proj-narrow.svg"><img src="./assets/ko/relic-final-proj.svg" width="100%" alt="Floe, 전설. 배 · 데스크톱 앱 · 팀. 효과: AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 내 몫: 5인 팀 팀장 · 총괄 · AI 연동."></picture></a>
+<a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/ko/relic-final-proj-narrow.svg"><img src="./assets/ko/relic-final-proj.svg" width="100%" alt="Floe, 전설. 배 · 데스크톱 앱 · 팀. 효과: AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 내 몫: 4인 팀 팀장 · 총괄 · AI 연동."></picture></a>
 
 <a href="https://github.com/gamercross/archi-board"><img src="./assets/ko/relic-archi-board.svg" width="410" alt="Archi Board, 전설. 주문서 · Claude Code 스킬. 효과: 코드와 문서를 읽어 아키텍처 보드 한 장을 그리는 스킬. 내 몫: 혼자 만듦."></a>
 <a href="https://gamercross.github.io/work/knowledge-engine/"><img src="./assets/ko/relic-knowledge-engine.svg" width="410" alt="Knowledge Engine, 영웅. 서책 · Claude Code 스킬. 효과: 생각 · 작업 · 일정 기록을 정보에서 지식으로 올리는 스킬 여덟. 내 몫: 혼자 만듦."></a>
@@ -157,7 +157,7 @@
 
 <p><a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">Floe 내려받기</a> · <a href="https://gamercross.github.io/work/floe/">Floe 작품 소개</a><br><a href="https://gamercross.github.io/archi-board/">Archi Board 예시</a> · <a href="https://gamercross.github.io/work/dotci/">DOTCI 작품 소개</a></p>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/ko/guild-narrow.svg"><img src="./assets/ko/guild.svg" width="100%" alt="의뢰 기록판. PELOVA: 바이브코딩 데스크톱 앱 팀 프로젝트. 내 몫: QA(만든 것이 제대로 도는지 확인하는 일). 결과: 팀은 우송대학교 2026년도 제2회 AI·SW 창업아이디어 경진대회에서 2위(교내상)를 했습니다. Floe: AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 내 몫: 5인 팀 팀장, 총괄과 AI 연동. 결과: 대외수상 본선 우수상."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/ko/guild-narrow.svg"><img src="./assets/ko/guild.svg" width="100%" alt="의뢰 기록판. PELOVA: 바이브코딩 데스크톱 앱 팀 프로젝트. 내 몫: QA(만든 것이 제대로 도는지 확인하는 일). 결과: 팀은 우송대학교 2026년도 제2회 AI·SW 창업아이디어 경진대회에서 2위(교내상)를 했습니다. Floe: AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 내 몫: 4인 팀 팀장, 총괄과 AI 연동. 결과: 대외수상 본선 우수상."></picture>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/aws-narrow.svg"><img src="./assets/ko/aws.svg" width="100%" alt="옆에서 배운 것: Floe 데모를 AWS에 배포. 팀 과제 가운데 제가 정하고 실행한 부분만 적었습니다. 방문자는 CloudFront(HTTPS · OAC)를 거쳐 S3(비공개, site 칸만 읽힘)를 봅니다. Terraform(plan, apply)으로 CloudFront와 S3를 만들었습니다. 실선은 방문자의 요청이 지나는 길, 점선은 Terraform으로 만든 것입니다."></picture>
 

@@ -16,7 +16,7 @@
 <table>
 <tr><th>Layer</th><th>What it does</th><th>Featured</th></tr>
 <tr><td><b>Design</b></td><td>What and why</td><td><a href="https://github.com/gamercross/archi-board">archi-board</a></td></tr>
-<tr><td><b>Server</b></td><td>Make it run</td><td>Java · Spring server · Spring 2027 · preparing</td></tr>
+<tr><td><b>Server</b></td><td>Make it run</td><td>Java · Spring server · 2027 · preparing</td></tr>
 <tr><td><b>Data</b></td><td>Gather and prove</td><td><a href="https://github.com/gamercross/seoul-temperature-analysis">Seoul temperature analysis</a></td></tr>
 <tr><td><b>Answering</b></td><td>Answer with proof</td><td><a href="https://gamercross.github.io/en/work/knowledge-engine/">knowledge-engine</a></td></tr>
 <tr><td><b>Showing</b></td><td>Explain to others</td><td><a href="https://gamercross.github.io/en/">Portfolio</a> · <a href="https://gamercross.github.io/career-roadmap/en/">Roadmap</a></td></tr>
@@ -78,7 +78,7 @@
 
 <h4><picture><source media="(max-width: 600px)" srcset="./assets/en/path-3-narrow.svg"><img src="./assets/en/path-3.svg" width="100%" alt="Third path: Team Work · Awards. Built as a team and awarded at competitions."></picture></h4>
 
-<p align="left"><b>Floe</b><br>A desktop app that helps people who hand coding to AI finish what they build. Outside award: Excellence Award, finals (2026)<br>My part: Lead of a team of five · direction · AI integration | Open: <a href="https://gamercross.github.io/en/work/floe/">About</a> · <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">Releases</a> | Code: <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj">Final-Proj</a></p>
+<p align="left"><b>Floe</b><br>A desktop app that helps people who hand coding to AI finish what they build. Outside award: Excellence Award, finals (2026)<br>My part: Lead of a team of four · direction · AI integration | Open: <a href="https://gamercross.github.io/en/work/floe/">About</a> · <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">Releases</a> | Code: <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj">Final-Proj</a></p>
 <p align="left"><b>DOTCI</b><br>A web app for freshmen: reach a campus spot and a senior’s note opens. Campus awards: 1st and 2nd (2026)<br>My part: Team of three · QA · visual design · presenting | Open: <a href="https://gamercross.github.io/en/work/dotci/">About</a> | Code: linked from About</p>
 <p align="left"><b>PELOVA</b><br>A vibe-coding desktop app, built as a team. Campus award: 2nd (2026)<br>My part: QA | no public link</p>
 
@@ -148,7 +148,7 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-4-narrow.svg"><img src="./assets/en/chapter-4.svg" width="100%" alt="Chapter IV: Relics"></picture></h3>
 
-<a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/en/relic-final-proj-narrow.svg"><img src="./assets/en/relic-final-proj.svg" width="100%" alt="Floe, Legendary. Vessel · desktop app · team. Effect: A desktop app that helps people who hand coding to AI finish what they build. My part: Lead of a team of five · direction · AI integration."></picture></a>
+<a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/en/relic-final-proj-narrow.svg"><img src="./assets/en/relic-final-proj.svg" width="100%" alt="Floe, Legendary. Vessel · desktop app · team. Effect: A desktop app that helps people who hand coding to AI finish what they build. My part: Lead of a team of four · direction · AI integration."></picture></a>
 
 <a href="https://github.com/gamercross/archi-board"><img src="./assets/en/relic-archi-board.svg" width="410" alt="Archi Board, Legendary. Spellbook · Claude Code skill. Effect: A skill that reads code and documents and draws one architecture board. My part: Built alone."></a>
 <a href="https://gamercross.github.io/en/work/knowledge-engine/"><img src="./assets/en/relic-knowledge-engine.svg" width="410" alt="Knowledge Engine, Epic. Tome · Claude Code skills. Effect: Eight skills that raise records of thought, work, and schedule from information to knowledge. My part: Built alone."></a>
@@ -157,7 +157,7 @@
 
 <p><a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj/releases">Floe releases</a> · <a href="https://gamercross.github.io/en/work/floe/">About Floe</a><br><a href="https://gamercross.github.io/archi-board/">Archi Board example</a> · <a href="https://gamercross.github.io/en/work/dotci/">About DOTCI</a></p>
 
-<picture><source media="(max-width: 600px)" srcset="./assets/en/guild-narrow.svg"><img src="./assets/en/guild.svg" width="100%" alt="Guild record board. PELOVA: A vibe-coding desktop app, built as a team. My part: QA: checking that what we built actually works. Result: The team placed 2nd (campus award) at Woosong University’s 2nd AI·SW Startup Idea Competition, 2026. Floe: A desktop app that helps people who hand coding to AI finish what they build. My part: Lead of a team of five: direction and AI integration. Result: Outside award: Excellence Award, finals."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/en/guild-narrow.svg"><img src="./assets/en/guild.svg" width="100%" alt="Guild record board. PELOVA: A vibe-coding desktop app, built as a team. My part: QA: checking that what we built actually works. Result: The team placed 2nd (campus award) at Woosong University’s 2nd AI·SW Startup Idea Competition, 2026. Floe: A desktop app that helps people who hand coding to AI finish what they build. My part: Lead of a team of four: direction and AI integration. Result: Outside award: Excellence Award, finals."></picture>
 
 <picture><source media="(max-width: 600px)" srcset="./assets/en/aws-narrow.svg"><img src="./assets/en/aws.svg" width="100%" alt="Learned alongside: the Floe demo on AWS. Only the parts of the team assignment that I decided and carried out. A visitor reaches S3 (private, only site/ is read) through CloudFront (HTTPS · OAC). CloudFront and S3 were built with Terraform (plan, apply). Solid line: the path of a visitor’s request. Dashed: what was built with Terraform."></picture>
 
