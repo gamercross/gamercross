@@ -148,7 +148,7 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-4-narrow.svg"><img src="./assets/en/chapter-4.svg" width="100%" alt="Chapter IV: Knowledge Recipes"></picture></h3>
 
-<p>Select a card to open the record of that study.</p>
+<p>Select a card to open that record.</p>
 
 <a href="https://github.com/gamercross/codyssey"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-codyssey-narrow.svg"><img src="./assets/en/recipe-codyssey.svg" width="410" alt="Codyssey, in progress. Native done · All-in-One ongoing. What I studied: from dev environment to web pages, I studied the principles by building things myself. Ingredients: Docker · Python · React. Opens the Codyssey record."></picture></a>
 
