@@ -146,7 +146,13 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/ko/study-narrow.svg"><img src="./assets/ko/study.svg" width="100%" alt="스터디와 학교 공부. 학교 전공: 2023년 파이썬 알고리즘, 웹, 컴퓨터 개론, C/C++ 집중 과정; 2026년 데이터베이스, 네트워크, 임베디드, C++, 리눅스, 클라우드, 소프트웨어 공학. 혼자 잇는 과정: 수학 (이산수학부터, 시작 전), 원리 책 (18장 가운데 3장 씀), 백엔드 네 단계 (2단계 끝). 함께 읽기: 2025년 여름, SUSC 대학연합동아리에서 게임과 AI 논문 읽기 스터디를 했습니다. 학과 동아리: WebWizard를 2023년에 동료들과 다시 세웠고, 2026년 2학기에 신입을 모아 OT를 열었습니다."></picture>
 
-<h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-4-narrow.svg"><img src="./assets/ko/chapter-4.svg" width="100%" alt="제4장 유물"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-4-narrow.svg"><img src="./assets/ko/chapter-4.svg" width="100%" alt="제4장 지식 레시피"></picture></h3>
+
+<p>카드를 누르면 그 공부를 모은 기록이 열립니다.</p>
+
+<a href="https://github.com/gamercross/codyssey"><picture><source media="(max-width: 600px)" srcset="./assets/ko/recipe-codyssey-narrow.svg"><img src="./assets/ko/recipe-codyssey.svg" width="410" alt="코디세이, 진행 중. 네이티브 수료 · 올인원 공부 중. 배운 것: 개발환경부터 웹 화면까지, 직접 만들며 원리를 공부했습니다. 재료: Docker · Python · React. 누르면 코디세이 기록이 열립니다."></picture></a>
+
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-5-narrow.svg"><img src="./assets/ko/chapter-5.svg" width="100%" alt="제5장 유물"></picture></h3>
 
 <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/ko/relic-final-proj-narrow.svg"><img src="./assets/ko/relic-final-proj.svg" width="100%" alt="Floe, 전설. 배 · 데스크톱 앱 · 팀. 효과: AI에게 코드를 맡기는 사람이 끝까지 만들게 돕는 데스크톱 앱. 내 몫: 5인 팀 팀장 · 총괄 · AI 연동."></picture></a>
 
@@ -167,7 +173,7 @@
 
 <p><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">원리 책 보기</a></p>
 
-<h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-5-narrow.svg"><img src="./assets/ko/chapter-5.svg" width="100%" alt="제5장 발자취"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-6-narrow.svg"><img src="./assets/ko/chapter-6.svg" width="100%" alt="제6장 발자취"></picture></h3>
 
 <img src="./assets/header.gif" width="100%" alt="별이 흐르는 밤하늘의 프리렌">
 
@@ -175,7 +181,7 @@
 
 <img src="https://raw.githubusercontent.com/gamercross/gamercross/output/snake-night.svg" width="100%" alt="기여 칸을 지나가는 뱀">
 
-<h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-6-narrow.svg"><img src="./assets/ko/chapter-6.svg" width="100%" alt="제6장 사역마 보내기"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/ko/chapter-7-narrow.svg"><img src="./assets/ko/chapter-7.svg" width="100%" alt="제7장 사역마 보내기"></picture></h3>
 
 <a href="https://gamercross.github.io/"><img src="./assets/ko/btn-portfolio.svg" height="36" alt="포트폴리오"></a>
 <a href="https://gamercross.github.io/en/"><img src="./assets/ko/btn-portfolio-alt.svg" height="36" alt="영어 포트폴리오"></a>

@@ -146,7 +146,13 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/en/study-narrow.svg"><img src="./assets/en/study.svg" width="100%" alt="Studies and coursework. Coursework: 2023 Python algorithms, Web, Intro to computing, C/C++ intensive; 2026 Databases, Networks, Embedded, C++, Linux, Cloud, Software engineering. On my own: Math (from discrete math, not started), Principles book (3 of 18 chapters written), Four backend stages (2 stages done). Reading together: In summer 2025 I joined a study on game and AI papers at SUSC, an inter-university club. Department club: In 2023 I revived WebWizard with peers, and in fall 2026 we gathered newcomers and held an orientation."></picture>
 
-<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-4-narrow.svg"><img src="./assets/en/chapter-4.svg" width="100%" alt="Chapter IV: Relics"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-4-narrow.svg"><img src="./assets/en/chapter-4.svg" width="100%" alt="Chapter IV: Knowledge Recipes"></picture></h3>
+
+<p>Select a card to open the record of that study.</p>
+
+<a href="https://github.com/gamercross/codyssey"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-codyssey-narrow.svg"><img src="./assets/en/recipe-codyssey.svg" width="410" alt="Codyssey, in progress. Native done · All-in-One ongoing. What I studied: from dev environment to web pages, I studied the principles by building things myself. Ingredients: Docker · Python · React. Opens the Codyssey record."></picture></a>
+
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-5-narrow.svg"><img src="./assets/en/chapter-5.svg" width="100%" alt="Chapter V: Relics"></picture></h3>
 
 <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/en/relic-final-proj-narrow.svg"><img src="./assets/en/relic-final-proj.svg" width="100%" alt="Floe, Legendary. Vessel · desktop app · team. Effect: A desktop app that helps people who hand coding to AI finish what they build. My part: Lead of a team of five · direction · AI integration."></picture></a>
 
@@ -167,7 +173,7 @@
 
 <p><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">Principles book (written in Korean)</a></p>
 
-<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-5-narrow.svg"><img src="./assets/en/chapter-5.svg" width="100%" alt="Chapter V: The Trail"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-6-narrow.svg"><img src="./assets/en/chapter-6.svg" width="100%" alt="Chapter VI: The Trail"></picture></h3>
 
 <img src="./assets/header.gif" width="100%" alt="Frieren under a flowing night sky">
 
@@ -175,7 +181,7 @@
 
 <img src="https://raw.githubusercontent.com/gamercross/gamercross/output/snake-night.svg" width="100%" alt="A snake crossing the contribution grid">
 
-<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-6-narrow.svg"><img src="./assets/en/chapter-6.svg" width="100%" alt="Chapter VI: Send a Familiar"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-7-narrow.svg"><img src="./assets/en/chapter-7.svg" width="100%" alt="Chapter VII: Send a Familiar"></picture></h3>
 
 <a href="https://gamercross.github.io/en/"><img src="./assets/en/btn-portfolio.svg" height="36" alt="Portfolio"></a>
 <a href="https://gamercross.github.io/"><img src="./assets/en/btn-portfolio-alt.svg" height="36" alt="Portfolio in Korean"></a>
