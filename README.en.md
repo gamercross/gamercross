@@ -146,7 +146,16 @@
 
 <picture><source media="(max-width: 600px)" srcset="./assets/en/study-narrow.svg"><img src="./assets/en/study.svg" width="100%" alt="Studies and coursework. Coursework: 2023 Python algorithms, Web, Intro to computing, C/C++ intensive; 2026 Databases, Networks, Embedded, C++, Linux, Cloud, Software engineering. On my own: Math (from discrete math, not started), Principles book (3 of 18 chapters written), Four backend stages (2 stages done). Reading together: In summer 2025 I joined a study on game and AI papers at SUSC, an inter-university club. Department club: In 2023 I revived WebWizard with peers, and in fall 2026 we gathered newcomers and held an orientation."></picture>
 
-<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-4-narrow.svg"><img src="./assets/en/chapter-4.svg" width="100%" alt="Chapter IV: Relics"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-4-narrow.svg"><img src="./assets/en/chapter-4.svg" width="100%" alt="Chapter IV: Knowledge Recipes"></picture></h3>
+
+<p>Select a card to open its repository.</p>
+
+<a href="https://github.com/gamercross/codyssey"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-codyssey-narrow.svg"><img src="./assets/en/recipe-codyssey.svg" width="410" alt="Codyssey, in progress. Native done · All-in-One ongoing. What I studied: I studied by building: a dev environment with Docker and web pages with React. Ingredients: Docker · Python · React. Opens the Codyssey record."></picture></a>
+<a href="https://github.com/gamercross/study"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-study-narrow.svg"><img src="./assets/en/recipe-study.svg" width="410" alt="Study, in progress. 12 major courses · self-study. What I studied: data structures in C++, SQL on Oracle and deployment on AWS. Ingredients: C++ · Oracle · AWS. Opens the study record."></picture></a>
+<a href="https://github.com/gamercross/archi-board"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-archi-board-narrow.svg"><img src="./assets/en/recipe-archi-board.svg" width="410" alt="Archi Board, released. Claude Code skill · built alone. What I studied: how to draw the structure of code on one page with ArchiMate and UML. Ingredients: JavaScript · ArchiMate · UML. Opens the Archi Board repository."></picture></a>
+<a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-systems-narrow.svg"><img src="./assets/en/recipe-systems.svg" width="410" alt="Systems Engineering, completed. Floe · team project · team lead. What I studied: building an Electron app as a team, I studied requirements, design and AI APIs. Ingredients: Electron · Node.js · Claude. Opens the Floe team repository."></picture></a>
+
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-5-narrow.svg"><img src="./assets/en/chapter-5.svg" width="100%" alt="Chapter V: Relics"></picture></h3>
 
 <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/en/relic-final-proj-narrow.svg"><img src="./assets/en/relic-final-proj.svg" width="100%" alt="Floe, Legendary. Vessel · desktop app · team. Effect: A desktop app that helps people who hand coding to AI finish what they build. My part: Lead of a team of five · direction · AI integration."></picture></a>
 
@@ -167,7 +176,7 @@
 
 <p><a href="https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md">Principles book (written in Korean)</a></p>
 
-<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-5-narrow.svg"><img src="./assets/en/chapter-5.svg" width="100%" alt="Chapter V: The Trail"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-6-narrow.svg"><img src="./assets/en/chapter-6.svg" width="100%" alt="Chapter VI: The Trail"></picture></h3>
 
 <img src="./assets/header.gif" width="100%" alt="Frieren under a flowing night sky">
 
@@ -175,7 +184,7 @@
 
 <img src="https://raw.githubusercontent.com/gamercross/gamercross/output/snake-night.svg" width="100%" alt="A snake crossing the contribution grid">
 
-<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-6-narrow.svg"><img src="./assets/en/chapter-6.svg" width="100%" alt="Chapter VI: Send a Familiar"></picture></h3>
+<h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-7-narrow.svg"><img src="./assets/en/chapter-7.svg" width="100%" alt="Chapter VII: Send a Familiar"></picture></h3>
 
 <a href="https://gamercross.github.io/en/"><img src="./assets/en/btn-portfolio.svg" height="36" alt="Portfolio"></a>
 <a href="https://gamercross.github.io/"><img src="./assets/en/btn-portfolio-alt.svg" height="36" alt="Portfolio in Korean"></a>
