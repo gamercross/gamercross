@@ -102,7 +102,7 @@
 - **프로그램** [프롬프트 관리 앱](https://github.com/gamercross/My-Prompt-Manager) · [여행 도우미](https://github.com/gamercross/K-Travel-Assistant) · [서울 기온 분석](https://github.com/gamercross/seoul-temperature-analysis) · [데이터를 아는 AI 비서](https://github.com/gamercross/data-ai-assistant)
 - **시험과 비교** [Floe로 다시 풀기 1](https://github.com/gamercross/test-1) · [Floe로 다시 풀기 2](https://github.com/gamercross/test-2) · [출발점 비교 실험](https://github.com/gamercross/Final-Proj-Result)
 - **파이널** [팀 프로젝트 Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
-- **입학연수** [Docker 작업실](https://github.com/gamercross/codyssey-1-1) · [파이썬 퀴즈 게임](https://github.com/gamercross/codyssey-1-2) · [작은 NPU 시뮬레이터](https://github.com/gamercross/codyssey-1-3)
+- **입학연수** Docker 작업실 · 파이썬 퀴즈 게임 · 작은 NPU 시뮬레이터
 - **본과정** [나를 소개하는 한 페이지](https://github.com/gamercross/codyssey-allinone-main-1-1)
 - **수업 팀 과제** [캠핑카 대여 웹 (데이터베이스 수업 · 보관)](https://github.com/gamercross/databasework)
 
@@ -150,8 +150,8 @@
 
 <p>카드를 누르면 그 공부가 담긴 저장소가 열립니다.</p>
 
-<a href="https://github.com/gamercross/codyssey"><picture><source media="(max-width: 600px)" srcset="./assets/ko/recipe-codyssey-narrow.svg"><img src="./assets/ko/recipe-codyssey.svg" width="410" alt="코디세이, 진행 중. 네이티브 수료 · 올인원 공부 중. 배운 것: Docker로 개발환경을, React로 웹 화면을 만들며 공부했습니다. 재료: Docker · Python · React. 누르면 코디세이 기록이 열립니다."></picture></a>
-<a href="https://github.com/gamercross/study"><picture><source media="(max-width: 600px)" srcset="./assets/ko/recipe-study-narrow.svg"><img src="./assets/ko/recipe-study.svg" width="410" alt="공부, 진행 중. 전공 12과목 · 혼자 잇는 공부. 배운 것: C++로 자료구조를, 오라클로 SQL을, AWS로 배포를 공부했습니다. 재료: C++ · Oracle · AWS. 누르면 스터디 기록이 열립니다."></picture></a>
+<a href="https://github.com/gamercross/codyssey/blob/main/README.ko.md"><picture><source media="(max-width: 600px)" srcset="./assets/ko/recipe-codyssey-narrow.svg"><img src="./assets/ko/recipe-codyssey.svg" width="410" alt="코디세이, 진행 중. 네이티브 수료 · 올인원 공부 중. 배운 것: Docker로 개발환경을, React로 웹 화면을 만들며 공부했습니다. 재료: Docker · Python · React. 누르면 코디세이 기록이 열립니다."></picture></a>
+<a href="https://github.com/gamercross/study/blob/main/README.ko.md"><picture><source media="(max-width: 600px)" srcset="./assets/ko/recipe-study-narrow.svg"><img src="./assets/ko/recipe-study.svg" width="410" alt="공부, 진행 중. 전공 12과목 · 혼자 잇는 공부. 배운 것: C++로 자료구조를, 오라클로 SQL을, AWS로 배포를 공부했습니다. 재료: C++ · Oracle · AWS. 누르면 스터디 기록이 열립니다."></picture></a>
 <a href="https://github.com/gamercross/archi-board"><picture><source media="(max-width: 600px)" srcset="./assets/ko/recipe-archi-board-narrow.svg"><img src="./assets/ko/recipe-archi-board.svg" width="410" alt="아키보드, 공개 중. Claude Code 스킬 · 혼자 만듦. 배운 것: ArchiMate와 UML로 코드의 구조를 한 장에 그리는 법을 공부했습니다. 재료: JavaScript · ArchiMate · UML. 누르면 아키보드 저장소가 열립니다."></picture></a>
 <a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/ko/recipe-systems-narrow.svg"><img src="./assets/ko/recipe-systems.svg" width="410" alt="시스템 공학, 완성. Floe · 팀 프로젝트 · 팀장. 배운 것: Electron 앱을 팀으로 만들며 요구사항과 설계, AI 연동을 공부했습니다. 재료: Electron · Node.js · Claude. 누르면 Floe 팀 저장소가 열립니다."></picture></a>
 
