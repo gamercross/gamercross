@@ -148,9 +148,12 @@
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-4-narrow.svg"><img src="./assets/en/chapter-4.svg" width="100%" alt="Chapter IV: Knowledge Recipes"></picture></h3>
 
-<p>Select a card to open that record.</p>
+<p>Select a card to open its repository.</p>
 
-<a href="https://github.com/gamercross/codyssey"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-codyssey-narrow.svg"><img src="./assets/en/recipe-codyssey.svg" width="410" alt="Codyssey, in progress. Native done · All-in-One ongoing. What I studied: from dev environment to web pages, I studied the principles by building things myself. Ingredients: Docker · Python · React. Opens the Codyssey record."></picture></a>
+<a href="https://github.com/gamercross/codyssey"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-codyssey-narrow.svg"><img src="./assets/en/recipe-codyssey.svg" width="410" alt="Codyssey, in progress. Native done · All-in-One ongoing. What I studied: I studied by building: a dev environment with Docker and web pages with React. Ingredients: Docker · Python · React. Opens the Codyssey record."></picture></a>
+<a href="https://github.com/gamercross/study"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-study-narrow.svg"><img src="./assets/en/recipe-study.svg" width="410" alt="Study, in progress. 12 major courses · self-study. What I studied: data structures in C++, SQL on Oracle and deployment on AWS. Ingredients: C++ · Oracle · AWS. Opens the study record."></picture></a>
+<a href="https://github.com/gamercross/archi-board"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-archi-board-narrow.svg"><img src="./assets/en/recipe-archi-board.svg" width="410" alt="Archi Board, released. Claude Code skill · built alone. What I studied: how to draw the structure of code on one page with ArchiMate and UML. Ingredients: JavaScript · ArchiMate · UML. Opens the Archi Board repository."></picture></a>
+<a href="https://github.com/2026-Codyssey-Final-Proj/Final-Proj"><picture><source media="(max-width: 600px)" srcset="./assets/en/recipe-systems-narrow.svg"><img src="./assets/en/recipe-systems.svg" width="410" alt="Systems Engineering, completed. Floe · team project · team lead. What I studied: building an Electron app as a team, I studied requirements, design and AI APIs. Ingredients: Electron · Node.js · Claude. Opens the Floe team repository."></picture></a>
 
 <h3><picture><source media="(max-width: 600px)" srcset="./assets/en/chapter-5-narrow.svg"><img src="./assets/en/chapter-5.svg" width="100%" alt="Chapter V: Relics"></picture></h3>
 
