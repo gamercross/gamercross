@@ -102,7 +102,7 @@
 - **Programs** [Prompt manager app](https://github.com/gamercross/My-Prompt-Manager) · [Travel assistant](https://github.com/gamercross/K-Travel-Assistant) · [Analysis of Seoul temperatures](https://github.com/gamercross/seoul-temperature-analysis) · [AI assistant that knows the data](https://github.com/gamercross/data-ai-assistant)
 - **Trials and comparisons** [Redone with Floe 1](https://github.com/gamercross/test-1) · [Redone with Floe 2](https://github.com/gamercross/test-2) · [Starting-point comparison](https://github.com/gamercross/Final-Proj-Result)
 - **Final** [Team project Floe](https://github.com/2026-Codyssey-Final-Proj/Final-Proj)
-- **Entrance training** [Docker workshop](https://github.com/gamercross/codyssey-1-1) · [Python quiz game](https://github.com/gamercross/codyssey-1-2) · [Small NPU simulator](https://github.com/gamercross/codyssey-1-3)
+- **Entrance training** Docker workshop · Python quiz game · Small NPU simulator
 - **Main course** [A one-page introduction](https://github.com/gamercross/codyssey-allinone-main-1-1)
 - **Class team assignment** [Camper rental web app (database class · archived)](https://github.com/gamercross/databasework)
 
